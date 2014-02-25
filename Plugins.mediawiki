@@ -1,0 +1,35 @@
+there are the following known 3rd party plugins (some might be incompatible with the latest release)
+
+NOTE: deadbeef player developers don't have anything to do with these plugins.
+
+[http://gitorious.org/deadbeef-sm-plugins/pages/Home JACK Output]
+
+[http://gitorious.org/deadbeef-sm-plugins/pages/Home BS2B DSP]
+
+[http://gitorious.org/deadbeef-sm-plugins/pages/Home Stereo Widener DSP]
+
+[http://twilightro.kafuka.org/~blackhole89/dump.php M3U reader] (0.4.4 only)
+
+[http://twilightro.kafuka.org/~blackhole89/dump.php DiskWriter (OggVorbis converter)] (0.4.4 only)
+
+[http://github.com/Themaister/RSound RSound output plugin]
+
+[http://code.google.com/p/deadbeef-ssp deadbeef-ssp plugin] - pauses and resumes automatically on screensaver / lock screen events
+
+[http://bitbucket.org/trollixx/deadbeef-lyrics lyrics sidebar] by Trollix
+
+[http://bitbucket.org/Not_eXist/deadbeef-infobar/overview infobar] lyrics + bio plugin by Not_eXist
+
+[http://github.com/shaohao/vfs_rar vfs_rar] rar vfs plugin by 少昊
+
+[http://github.com/kernelhcy/DeaDBeeF-MPRIS-plugin MPRIS plugin] control player with MPRIS clients, by 我
+
+[http://code.google.com/p/deadbeef-pause-on-lock/ GNOME Pause On Lock] by Ruslan Khusnullin
+
+[http://github.com/barthez/deadbeef-gnome-mmkeys/ GNOME Multimedia Keys support] by Ruslan Khusnullin and Bartłomiej Bułat
+
+[http://github.com/scorpp/db-vk vkontakte.ru plugin] by scorpp
+
+[http://github.com/redpunk231/deadbeef-qt qt gui plugin] by Anton Novikov, Semen Minyushov and Karjavin Roman
+
+[http://github.com/johnwchadwick/deadbeef-vgmstream deadbeef-vgmstream plugin] by John Chadwick
