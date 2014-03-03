@@ -33,3 +33,7 @@ NOTE: deadbeef player developers don't have anything to do with these plugins.
 [http://github.com/redpunk231/deadbeef-qt qt gui plugin] by Anton Novikov, Semen Minyushov and Karjavin Roman
 
 [http://github.com/johnwchadwick/deadbeef-vgmstream deadbeef-vgmstream plugin] by John Chadwick
+
+[https://github.com/dzidzitop/gravifon_scrobbler_deadbeef_plugin](Gravifon scrobbler plugin for DeaDBeeF) by Dźmitry Laŭčuk
+
+[https://sourceforge.net/projects/deadbeef-fb/](FileBrowser plugin) by Jan D. Behrens
