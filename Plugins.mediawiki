@@ -18,7 +18,7 @@ NOTE: deadbeef player developers don't have anything to do with these plugins.
 
 [http://bitbucket.org/trollixx/deadbeef-lyrics lyrics sidebar] by Trollix
 
-[http://bitbucket.org/Not_eXist/deadbeef-infobar/overview infobar] lyrics + bio plugin by Not_eXist
+[http://bitbucket.org/dsimbiriatin/deadbeef-infobar infobar] lyrics + bio plugin by Not_eXist
 
 [http://github.com/shaohao/vfs_rar vfs_rar] rar vfs plugin by 少昊
 
