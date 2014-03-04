@@ -2,11 +2,11 @@ there are the following known 3rd party plugins (some might be incompatible with
 
 NOTE: deadbeef player developers don't have anything to do with these plugins.
 
-[http://gitorious.org/deadbeef-sm-plugins/pages/Home JACK Output]
+[http://gitorious.org/deadbeef-sm-plugins/jack JACK Output]
 
-[http://gitorious.org/deadbeef-sm-plugins/pages/Home BS2B DSP]
+[http://gitorious.org/deadbeef-sm-plugins/bs2b BS2B DSP]
 
-[http://gitorious.org/deadbeef-sm-plugins/pages/Home Stereo Widener DSP]
+[http://gitorious.org/deadbeef-sm-plugins/stereo-widener Stereo Widener DSP]
 
 [http://twilightro.kafuka.org/~blackhole89/dump.php M3U reader] (0.4.4 only)
 
