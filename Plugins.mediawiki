@@ -41,3 +41,5 @@ NOTE: deadbeef player developers don't have anything to do with these plugins.
 [http://github.com/cboxdoerfer/ddb_waveform_seekbar Waveform Seekbar] by Christian Boxdörfer
 
 [http://github.com/cboxdoerfer/ddb_musical_spectrum Musical Spectrum] by Christian Boxdörfer
+
+[http://github.com/cboxdoerfer/ddb_spectrogram Spectrogram] by Christian Boxdörfer
