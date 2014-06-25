@@ -1,8 +1,8 @@
-==How do i contribute?==
+#How do i contribute?
 
 see http://contributing.appspot.com/deadbeef
 
-==I want to help with translation. How do I do that?==
+##I want to help with translation. How do I do that?
 
 Please use Transifex [https://www.transifex.com/projects/p/deadbeef-player/ here]
 
@@ -10,21 +10,21 @@ Don't submit PO files directly to me.
 
 In the past, LXDE project was doing translation, but not anymore. Please use our own Transifex.
 
-==Deadbeef crashes or freezes. I want to report a bug. How do i do that?==
+##Deadbeef crashes or freezes. I want to report a bug. How do i do that?
 
 You need to make GDB backtrace.
 
-[[GDB HOWTO]]
+[GDB HOWTO](GDB HOWTO)
 
-==After upgrading Deadbeef to v0.5.0, some files (esp. 192KHz, or 96KHz/5.1) aren't playing anymore, while they played fine in 0.4.4. How do I fix that?==
+##After upgrading Deadbeef to v0.5.0, some files (esp. 192KHz, or 96KHz/5.1) aren't playing anymore, while they played fine in 0.4.4. How do I fix that?
 
-'''short answer:'''
+###short answer:
 
 upgrade to deadbeef-0.5.1, make sure that SRC (resampler) plugin has been built, then quit the player, and delete the file ~/.config/deadbeef/dspconfig.
 
 after player restart, it will auto-configure itself to emulate 0.4.4 behaviour.
 
-'''long answer:'''
+###long answer:
 
 by default, version 0.5 uses resampler provided by ALSA (or PulseAudio, or OSS - depending on chosen output plugin), and ALSA is not always capable to resample. and, in some cases, ALSA resampling cannot be used at all, depending on which output device is selected in Preferences.
 
@@ -34,36 +34,40 @@ To use libsamplerate resampling, go to Edit -> Preferences -> DSP, add Resampler
 
 SRC plugin from 0.5.1 can automatically configure samplerate to match output plugin.
 
-==Deadbeef takes too much CPU% when playing mp3/ogg/flac==
+##Deadbeef takes too much CPU% when playing mp3/ogg/flac
 
-* <=0.4.4: Try to reduce SRC quality in preferences window (SINC_FASTEST should fit most users)
-* <=0.4.4: Try to check "Use software ALSA resampling" box (This might reduce audio quality but improve performance. Depends on how ALSA is configured)
+* \<=0.4.4: Try to reduce SRC quality in preferences window (SINC_FASTEST should fit most users)
+* \<=0.4.4: Try to check "Use software ALSA resampling" box (This might reduce audio quality but improve performance. Depends on how ALSA is configured)
 * 0.5.0: switch off Resampler DSP plugin, if you are using it, or reconfigure it to use less CPU-intensive algorithm
 * If you are using PulseAudio, try to switch to ALSA output
 * Switch dmix to use 44100 Hz samplerate if your soundcard supports that. Read ALSA manual for the info on how to do that.
-* if you are using version <=0.4.4 - try updating to 0.5
+* if you are using version \<=0.4.4 - try updating to 0.5
 
-==Deadbeef takes too much CPU% when playing APE files==
+##Deadbeef takes too much CPU% when playing APE files
 
 APE files encoded with extreme compression settings may be very CPU intensive to decode. Consider switching to WavPack or FLAC.
 
-==Playlist, settings, etc are not saved if I kill X session, shut down or restart computer, etc==
+##Playlist, settings, etc are not saved if I kill X session, shut down or restart computer, etc
 
 session manager support has been implemented in deadbeef-0.5.5
 
-==Where is the project's roadmap?==
+##Where is the project's roadmap?
 
 In a safe secret place. No, you can't see it.
 
-==How do I use collection manager?==
+##How do I use collection manager?
 
 You need to find another player. In Deadbeef, collection management might be implemented in the future, but currently we have more important stuff to do.
 
-==Is it planned to make Windows/WM/WCE/MacOSX/iOS ports?==
+##Is it planned to make Windows/WM/WCE/iOS ports?
 
 No
 
-==Is there Android port?==
+##MacOSX port?
+
+It builds from trunk, using GTK3 for GUI, so pretty bad usability on OSX. There are chances that native Cocoa UI will appear in the future.
+
+##Is there Android port?
 
 It is now available from Android Market. not as free software though, but most of the source code is available, and plugin API is compatible with desktop version.
 
@@ -72,28 +76,28 @@ It can be found on the project page Files section, under Android folder. Downloa
 
 Compile steps (you will need to have some android/eclipse knowledge):
 
-# install android sdk and ndk
-# build jni code: cd android.freeplugins/jni ; make
-# build the package: launch eclipse, create the project from existing source (point it to android.freeplugins folder), then build
+* install android sdk and ndk
+* build jni code: cd android.freeplugins/jni ; make
+* build the package: launch eclipse, create the project from existing source (point it to android.freeplugins folder), then build
 
 it might require adding some of the ndk/sdk folders to PATH environment variable.
 
-==What other portable devices does Deadbeef runs on?==
+##What other portable devices does Deadbeef runs on?
 
 People succeeded to build and run it on Pandora and N900.
 
-==I have 50 ideas about what features must be added to the player!!!111oneone. Can i become idea-generator of the project, so that I tell, and developers do what I ask for?==
+##I have 50 ideas about what features must be added to the player!!!111oneone. Can i become idea-generator of the project, so that I tell, and developers do what I ask for?
 
 No
 
-==Can you implement <insert your favorite feature>? And when?==
+##Can you implement <insert your favorite feature>? And when?
 
 In most cases - yes, I can. But that doesn't mean I ever will, and I won't give any promises.
 
-==When will <the new release> appear on Ubuntu PPA?==
+##When will <the new release> appear on Ubuntu PPA?
 
 I've no idea when (and if) it will be available on PPA. I'm not using (and not planning to use) Ubuntu, and i don't have time to make builds for every distribution -- that's why i'm providing the universal builds that work on all Linux distributions, including Ubuntu.
 
-==How do i donate money?==
+##How do i donate money?
 
-Information is [http://deadbeef.sourceforge.net/support.html here]
+Information is (here)[http://deadbeef.sourceforge.net/support.html]
