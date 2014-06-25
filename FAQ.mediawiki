@@ -36,9 +36,9 @@ SRC plugin from 0.5.1 can automatically configure samplerate to match output plu
 
 ==Deadbeef takes too much CPU% when playing mp3/ogg/flac==
 
-* [<=0.4.4] Try to reduce SRC quality in preferences window (SINC_FASTEST should fit most users)
-* [<=0.4.4] Try to check "Use software ALSA resampling" box (This might reduce audio quality but improve performance. Depends on how ALSA is configured)
-* [0.5.0] switch off Resampler DSP plugin, if you are using it, or reconfigure it to use less CPU-intensive algorithm
+* <=0.4.4: Try to reduce SRC quality in preferences window (SINC_FASTEST should fit most users)
+* <=0.4.4: Try to check "Use software ALSA resampling" box (This might reduce audio quality but improve performance. Depends on how ALSA is configured)
+* 0.5.0: switch off Resampler DSP plugin, if you are using it, or reconfigure it to use less CPU-intensive algorithm
 * If you are using PulseAudio, try to switch to ALSA output
 * Switch dmix to use 44100 Hz samplerate if your soundcard supports that. Read ALSA manual for the info on how to do that.
 * if you are using version <=0.4.4 - try updating to 0.5
