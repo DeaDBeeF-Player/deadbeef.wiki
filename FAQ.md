@@ -100,4 +100,4 @@ When _you_ build it and put on PPA.
 
 ##How do i donate money?
 
-Information is (here)[http://deadbeef.sourceforge.net/support.html]
+Information is [here](http://deadbeef.sourceforge.net/support.html)
