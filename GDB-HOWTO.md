@@ -24,11 +24,11 @@ before calling configure. that will allow watching variable values, function arg
 
 ##Generating the backtrace
 
-# install GDB, e.g. "apt-get install gdb";
-# run "gdb deadbeef", and execute "r" command in the GDB shell (the player should start);
-# reproduce a crash, or press CTRL+c in GDB after the hang occurs;
-# in GDB, execute "thread apply all backtrace" command
-# copy the output into email/pastebin/textfile, etc, and send to devs
+* install GDB, e.g. "apt-get install gdb";
+* run "gdb deadbeef", and execute "r" command in the GDB shell (the player should start);
+* reproduce a crash, or press CTRL+c in GDB after the hang occurs;
+* in GDB, execute "thread apply all backtrace" command
+* copy the output into email/pastebin/textfile, etc, and send to devs
 
 ##After you've got the backtrace
 
