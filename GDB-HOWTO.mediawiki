@@ -10,7 +10,7 @@ The difference between a "normal" build and a debug build is that the debug buil
 
 Anyway, even if you're not a programmer - you can make a backtrace, and get the bug fixed. Just follow the instrunctions.
 
-You need to know how to run a terminal application, and how to execute a few commands in it. You should also be familiar with compilation basics. The [[Main Page]] in this wiki contains instructions how to compile deadbeef on different operating systems.
+You need to know how to run a terminal application, and how to execute a few commands in it. You should also be familiar with compilation basics. The [Main Page](Home) in this wiki contains instructions how to compile deadbeef on different operating systems.
 
 == Making the debug build ==
 
