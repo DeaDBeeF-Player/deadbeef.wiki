@@ -4,7 +4,7 @@ see http://contributing.appspot.com/deadbeef
 
 ##I want to help with translation. How do I do that?
 
-Please use Transifex [https://www.transifex.com/projects/p/deadbeef-player/ here]
+Please use Transifex [here](https://www.transifex.com/projects/p/deadbeef-player/)
 
 Don't submit PO files directly to me.
 
@@ -49,7 +49,7 @@ APE files encoded with extreme compression settings may be very CPU intensive to
 
 ##Playlist, settings, etc are not saved if I kill X session, shut down or restart computer, etc
 
-session manager support has been implemented in deadbeef-0.5.5
+[This bug](https://code.google.com/p/ddb/issues/detail?id=1112) is about the issue. Sorry, it's in russian. In general, it doesn't work yet, but I know about the issue, and will fix it when I get to it.
 
 ##Where is the project's roadmap?
 
