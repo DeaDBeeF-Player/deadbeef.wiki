@@ -96,7 +96,7 @@ In most cases - yes, I can. Tecnhically. But I don't have time for it, unless it
 
 ##When will <the new release> appear on Ubuntu PPA?
 
-I've no idea when (and if) it will be available on PPA. I'm not using (and not planning to use) Ubuntu, and i don't have time to make builds for every distribution -- that's why i'm providing the universal builds that work on all Linux distributions, including Ubuntu.
+When _you_ build it and put on PPA.
 
 ##How do i donate money?
 
