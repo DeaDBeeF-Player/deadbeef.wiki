@@ -90,7 +90,7 @@ People succeeded to build and run it on Pandora and N900.
 
 No
 
-##Can you implement <insert your favorite feature>? And when?
+##Can you implement \<insert your favorite feature\>? And when?
 
 In most cases - yes, I can. But that doesn't mean I ever will, and I won't give any promises.
 
