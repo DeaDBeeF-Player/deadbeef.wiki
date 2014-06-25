@@ -1,4 +1,4 @@
-== Introduction ==
+##Introduction
 
 Backtrace is a chain of function calls in the program at a given moment.
 
@@ -12,7 +12,7 @@ Anyway, even if you're not a programmer - you can make a backtrace, and get the 
 
 You need to know how to run a terminal application, and how to execute a few commands in it. You should also be familiar with compilation basics. The [Main Page](Home) in this wiki contains instructions how to compile deadbeef on different operating systems.
 
-== Making the debug build ==
+##Making the debug build
 
 At the very least it should be not stripped, which usually means that you need to compile your own build, because most of the pre-built packages are stripped ("strip --strip-unneeded deadbeef" was called by compile script), and the debug information such as line numbers was lost.
 
@@ -22,7 +22,7 @@ Simply doing "./configure && make && sudo make install" is sufficient, but if yo
  export CFLAGS="-O0 -g"
 before calling configure. that will allow watching variable values, function arguments, etc. otherwise they will be optimized out, and unavailable.
 
-== Generating the backtrace ==
+##Generating the backtrace
 
 # install GDB, e.g. "apt-get install gdb";
 # run "gdb deadbeef", and execute "r" command in the GDB shell (the player should start);
@@ -30,7 +30,7 @@ before calling configure. that will allow watching variable values, function arg
 # in GDB, execute "thread apply all backtrace" command
 # copy the output into email/pastebin/textfile, etc, and send to devs
 
-== After you've got the backtrace ==
+##After you've got the backtrace
 
 Perhaps you should wait for the developer's response before deleting the build -- maybe he needs additional information that you can acquire from the debug build you have. Having the build would significantly speed up fixing the problem you have.
 
