@@ -98,7 +98,7 @@ In most cases - yes, I can. Tecnhically. But I don't have time for it, unless it
 
 Please contact your distribution representative to get information about this issue. In Linux, it's not generally possible for software developers to control whether their software is in the repositories, or not. Please don't contact deadbeef developers with questions about this.
 
-##When will <the new release> appear on Ubuntu PPA?
+##When will \<the new release\> appear on Ubuntu PPA?
 
 When _you_ build it and put on PPA.
 
