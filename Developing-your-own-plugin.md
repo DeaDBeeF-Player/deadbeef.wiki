@@ -17,6 +17,10 @@ DSP plugins accept PCM, and do some processing on it. Good example is EQ. I'm su
 
 VFS plugins implement multiple data transfer protocols over a unified interface, which is similar to stdio file API. By default, Deadbeef ships with stdio (normal local files) and vfs_curl (streaming over procols provided by libcurl, such as http, ftp, etc) plugins. This plugin type can be used to implement support for GIO, archive formats, etc. Though it might need some work on the API side. At the time of writing (0.4.2) VFS plugin API only supports open/read/close operation, and some extra functions for http/icy specific stuff.
 
+### Playlist
+
+Implements loading and saving of playlists in various formats. Each playlist plugin can support multiple formats (e.g. M3U and PLS in the same plugin).
+
 ### Miscellaneous
 
 Plugins that can do anything not directly related to audio and I/O. For example, last.fm scrobbler. Usually, they are running in their own thread, sending and receiving signals to and from Deadbeef core.
