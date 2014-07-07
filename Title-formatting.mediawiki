@@ -1,3 +1,5 @@
+==Intro==
+
 Title formatting works by replacing special known characters with some text.
 
 Right now, every conversion starts with % symbol.
