@@ -16,7 +16,7 @@ This page is about how to learn about the new API, and how to port the existing 
 
 The API has changed, the GTKUI behavior changed, and the plugins can't use it correctly - so they crash or hang.
 
-To avoid that situation, the "gtkui" plugin has been renamed into "gtkui_1".
+To avoid that situation, the "gtkui" plugin id has been changed to "gtkui_1".
 
 Here's what happened, and why the plugins don't work.
 
@@ -43,7 +43,7 @@ The playlist browser is implemented as plugin, and you can learn how to develop 
 
 The gtkui_api.h contains the declaration of the new ddb_gtkui_widget_t, and there's lots of documentation in there.
 
-== Compatibility with deadbeef 0.5 and deadbeef 0.6  ==
+== Compatibility with both 0.5 and 0.6  ==
 
 Plugin developers can decide which versions of deadbeef they want to support.
 
