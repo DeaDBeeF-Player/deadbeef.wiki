@@ -82,7 +82,7 @@ Compile steps (you will need to have some android/eclipse knowledge):
 
 it might require adding some of the ndk/sdk folders to PATH environment variable.
 
-##What other portable devices does Deadbeef runs on?
+##What other portable devices does Deadbeef run on?
 
 People succeeded to build and run it on Pandora and N900.
 
