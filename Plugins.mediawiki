@@ -48,4 +48,4 @@ NOTE: deadbeef player developers don't have anything to do with these plugins.
 
 [http://github.com/skystrife/deadbeef-ipod IPod support] by Chase Geigle
 
-[https://github.com/dzidzitop/gravifon_lastfm_scrobbler_deadbeef_plugins alternative last.fm scrobbler] by Dźmitry Laŭčuk
+[https://github.com/dzidzitop/gravifon_lastfm_scrobbler_deadbeef_plugins An alternative last.fm scrobbler] by Dźmitry Laŭčuk
