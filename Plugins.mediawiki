@@ -47,3 +47,5 @@ NOTE: deadbeef player developers don't have anything to do with these plugins.
 [http://github.com/cboxdoerfer/ddb_bookmark_manager Bookmark Manager] by Christian Boxdörfer
 
 [http://github.com/skystrife/deadbeef-ipod IPod support] by Chase Geigle
+
+[https://github.com/dzidzitop/gravifon_lastfm_scrobbler_deadbeef_plugins alternative last.fm scrobbler] by Dźmitry Laŭčuk
