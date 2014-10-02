@@ -22,7 +22,7 @@ NOTE: deadbeef player developers don't have anything to do with these plugins.
 
 [http://github.com/shaohao/vfs_rar vfs_rar] rar vfs plugin by 少昊
 
-[http://github.com/kernelhcy/DeaDBeeF-MPRIS-plugin MPRIS plugin] control player with MPRIS clients, by 我
+[https://github.com/ihacklog/DeaDBeeF-MPRIS-plugin MPRIS plugin] control player with MPRIS clients, originally by 我, patched by 荒野无灯, sakal, 修复安装路径问题, and others
 
 [http://code.google.com/p/deadbeef-pause-on-lock/ GNOME Pause On Lock] by Ruslan Khusnullin
 
