@@ -70,6 +70,7 @@ To do this, plugins must connect with other plugins. To decide how and when to d
 1. start: use it for your plugin initialization, e.g. checking system requirements;
 2. connect: use it for detecting if other plugins are available. For example, if you want to use EQ plugin from your plugin -- the connect is the place to check if EQ is available;
 3. DB_EV_PLUGINSLOADED: use this if you must be 100% sure that all plugins are loaded and fully initialized. E.g. if you need to get a function pointer from another plugin, and store it (e.g. hotkeys plugin is doing this).
+
 ## Backwards compatibility
 
 Deadbeef has stable backwards-compatible API since version 0.5.0.
