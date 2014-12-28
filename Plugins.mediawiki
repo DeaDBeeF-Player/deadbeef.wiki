@@ -24,6 +24,8 @@ NOTE: deadbeef player developers don't have anything to do with these plugins.
 
 [https://github.com/ihacklog/DeaDBeeF-MPRIS-plugin MPRIS plugin] control player with MPRIS clients, originally by 我, patched by 荒野无灯, sakal, 修复安装路径问题, and others
 
+[https://github.com/Serranya/deadbeef-mpris2-plugin] another MPRIS plugin by Serranya
+
 [http://code.google.com/p/deadbeef-pause-on-lock/ GNOME Pause On Lock] by Ruslan Khusnullin
 
 [http://github.com/barthez/deadbeef-gnome-mmkeys/ GNOME Multimedia Keys support] by Ruslan Khusnullin and Bartłomiej Bułat
