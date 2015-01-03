@@ -49,3 +49,5 @@ NOTE: deadbeef player developers don't have anything to do with these plugins.
 [http://github.com/dzidzitop/gravifon_lastfm_scrobbler_deadbeef_plugins An alternative last.fm scrobbler] by Dźmitry Laŭčuk
 
 [http://github.com/cboxdoerfer/ddb_replaygain_control Replay gain control] by Christian Boxdörfer
+
+[http://sourceforge.net/projects/deadbeef-wf/ Waveform display similar to SoundCloud] by Zykure
