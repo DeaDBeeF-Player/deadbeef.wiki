@@ -23,6 +23,7 @@ in 0.4.4 empty title metadata would be automatically replaced with filename, whi
 * %n track nr
 * %N numtracks (in album)
 * %l length (duration)
+* %e playback position
 * %y date or year
 * %g genre
 * %c comment
