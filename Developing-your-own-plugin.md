@@ -4,7 +4,7 @@ We have several plugin types in Deadbeef. As a plugin author, you need to decide
 
 ### Decoder
 
-Reads a source file(s), and converts it to PCM format for playback. Also, decoder is responsible for checking file format (probing), inserting the track (of all subtracks) to playlist, seeking in the file, reading and writing metadata. Some of these features are optional to implement, but all of them are highly desirable from a good decoder plugin. There is a [decoder plugin template](https://github.com/Alexey-Yakovenko/deadbeef/blob/master/examples/decoder_template.c) in the root folder of source distribution. It might be slightly outdated though, but should be very handy to start off.
+Reads a source file(s), and converts it to PCM format for playback. Also, decoder is responsible for checking file format (probing), inserting the track (or all subtracks) to playlist, seeking in the file, reading and writing metadata. Some of these features are optional to implement, but all of them are highly desirable from a good decoder plugin. There is a [decoder plugin template](https://github.com/Alexey-Yakovenko/deadbeef/blob/master/examples/decoder_template.c) in the root folder of source distribution. It might be slightly outdated though, but should be very handy to start off.
 
 ### Output
 
