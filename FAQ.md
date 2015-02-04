@@ -65,7 +65,9 @@ No
 
 ##MacOSX port?
 
-It builds from trunk, using GTK3 for GUI, so pretty bad usability on OSX. There are chances that native Cocoa UI will appear in the future.
+The "tf" branch (the one with new title formatting work) contains OSX/cocoa port with xcode project and all the dependencies. This port is highly incomplete, compared to GTKUI, that's why there are no binary releases yet.
+
+A version with GTK3 UI might be buildable on master branch, but usability is pretty bad on this one.
 
 ##Is there Android port?
 
