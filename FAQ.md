@@ -16,24 +16,6 @@ You need to make GDB backtrace.
 
 [GDB HOWTO](GDB HOWTO)
 
-##After upgrading Deadbeef to v0.5.0, some files (esp. 192KHz, or 96KHz/5.1) aren't playing anymore, while they played fine in 0.4.4. How do I fix that?
-
-###short answer:
-
-upgrade to deadbeef-0.5.1, make sure that SRC (resampler) plugin has been built, then quit the player, and delete the file ~/.config/deadbeef/dspconfig.
-
-after player restart, it will auto-configure itself to emulate 0.4.4 behaviour.
-
-###long answer:
-
-by default, version 0.5 uses resampler provided by ALSA (or PulseAudio, or OSS - depending on chosen output plugin), and ALSA is not always capable to resample. and, in some cases, ALSA resampling cannot be used at all, depending on which output device is selected in Preferences.
-
-version 0.4.4 (and below) resampled output using libsamplerate by default, without using ALSA resampling -- that's why it always worked.
-
-To use libsamplerate resampling, go to Edit -> Preferences -> DSP, add Resampler plugin, and configure it to any samplerate that your output supports.
-
-SRC plugin from 0.5.1 can automatically configure samplerate to match output plugin.
-
 ##Deadbeef takes too much CPU% when playing mp3/ogg/flac
 
 * \<=0.4.4: Try to reduce SRC quality in preferences window (SINC_FASTEST should fit most users)
@@ -55,9 +37,9 @@ APE files encoded with extreme compression settings may be very CPU intensive to
 
 In a safe secret place. No, you can't see it.
 
-##How do I use collection manager?
+##How do I use collection manager / media library / ... ?
 
-You need to find another player. In Deadbeef, collection management might be implemented in the future, but currently we have more important stuff to do.
+You need to find another player. In Deadbeef, media library might be implemented in the future, but currently we have more important stuff to do.
 
 ##Is it planned to make Windows/WM/WCE/iOS ports?
 
@@ -94,7 +76,7 @@ No
 
 ##Can you implement \<insert your favorite feature\>? And when?
 
-In most cases - yes, I can. Tecnhically. But I don't have time for it, unless it's something simple, and I absolutely love it. In most other cases - patches are welcome.
+In most cases - yes, I can. Technically. But I don't have time for it, unless it's something simple, and I absolutely love it. In most other cases - patches are welcome.
 
 ##Why deadbeef is not available from \<my favorite distribution\>'s official package repository?
 
