@@ -1,4 +1,4 @@
-I hate code guidelines. Especially when they tell to use tabs instead of spaces, or put { on separate lines, or similar nonsense. But code must be consistent, so please try to following this very small set of rules/recommendations, when contributing to deadbeef.
+I hate code guidelines. Especially when they tell to use tabs instead of spaces, or put { on separate lines, or similar nonsense. But code must be consistent, so please try following this very small set of rules/recommendations, when contributing to deadbeef.
 
 * Follow the __existing style of a file__ as possible
 * __4 spaces__ for indentation (mandatory)
