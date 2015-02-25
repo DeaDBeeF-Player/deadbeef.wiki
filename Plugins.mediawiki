@@ -1,4 +1,4 @@
-there are the following known 3rd party plugins (some might be incompatible with the latest release)
+There are the following known 3rd party plugins.
 
 NOTE: deadbeef player developers don't have anything to do with these plugins.
 
