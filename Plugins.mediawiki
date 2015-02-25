@@ -52,4 +52,4 @@ NOTE: deadbeef player developers don't have anything to do with these plugins.
 
 [http://sourceforge.net/projects/deadbeef-wf/ Waveform display similar to SoundCloud] by Zykure
 
-[http://github.com/JesseFarebro/deadbeef-librarybrowser] folder-based library browser by Jesse Farebrother
+[http://github.com/JesseFarebro/deadbeef-librarybrowser Folder-based library browser] by Jesse Farebrother
