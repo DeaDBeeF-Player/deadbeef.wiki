@@ -31,7 +31,7 @@ APE files encoded with extreme compression settings may be very CPU intensive to
 
 ##Playlist, settings, etc are not saved if I kill X session, shut down or restart computer, etc
 
-[This bug](https://code.google.com/p/ddb/issues/detail?id=1112) is about the issue. Sorry, it's in russian. In general, it doesn't work yet, but I know about the issue, and will fix it when I get to it.
+[This bug](https://github.com/Alexey-Yakovenko/deadbeef/issues/1014) is about the issue. Sorry, it's in russian. In general, it doesn't work yet, but I know about the issue, and will fix it when I get to it.
 
 ##Where is the project's roadmap?
 
