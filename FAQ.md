@@ -10,7 +10,7 @@ Don't submit PO files directly to me.
 
 In the past, LXDE project was doing translation, but not anymore. Please use our own Transifex.
 
-##Deadbeef crashes or freezes. I want to report a bug. How do i do that?
+##Deadbeef crashes or freezes. I want to report a bug. How do I do that?
 
 You need to make GDB backtrace.
 
@@ -45,36 +45,27 @@ You need to find another player. In Deadbeef, media library might be implemented
 
 No
 
-##MacOSX port?
+## OS X port?
 
-The "tf" branch (the one with new title formatting work) contains OSX/cocoa port with xcode project and all the dependencies. This port is highly incomplete, compared to GTKUI, that's why there are no binary releases yet.
+The Cocoa port is usable, but is highly incomplete, compared to GTKUI, that's why there are no binary releases yet. It can be built in XCode using the supplied project files.
 
-A version with GTK3 UI might be buildable on master branch, but usability is pretty bad on this one.
+In the past, it was possible to build the GTKUI3 version on OS X using the *nix makefiles, but this is unsupported, and nobody is working on this.
 
-##Is there Android port?
+## Android port?
 
-It is now available from Android Market. not as free software though, but most of the source code is available, and plugin API is compatible with desktop version.
+It is available from Google Play Store. Not as free software though, but most of the source code is available, and plugin API is compatible with desktop version.
 
-Source code for Free Plugins Pack is available as separate download, for those who want to learn how to build their own plugins for android.
-It can be found on the project page Files section, under Android folder. Download, unpack into deadbeef folder. Folder hierarchy should look like deadbeef/android.freeplugins/...
-
-Compile steps (you will need to have some android/eclipse knowledge):
-
-* install android sdk and ndk
-* build jni code: cd android.freeplugins/jni ; make
-* build the package: launch eclipse, create the project from existing source (point it to android.freeplugins folder), then build
-
-it might require adding some of the ndk/sdk folders to PATH environment variable.
+For obtaining the most up-to-date sources of GPL and LGPL licensed plugins, please contact me at [this email](mailto:waker@users.sourceforge.net).
 
 ##What other portable devices does Deadbeef run on?
 
 People succeeded to build and run it on Pandora and N900.
 
-##I have 50 ideas about what features must be added to the player!!!111oneone. Can i become idea-generator of the project, so that I tell, and developers do what I ask for?
+##I have a ton of ideas about what features must be added to the player!!!111oneone. Can I become the idea-generator of the project, so that I tell, and developers do what I say?
 
-No
+No.
 
-##Can you implement \<insert your favorite feature\>? And when?
+##Can you implement \<my favorite feature\>? And when?
 
 In most cases - yes, I can. Technically. But I don't have time for it, unless it's something simple, and I absolutely love it. In most other cases - patches are welcome.
 
@@ -86,6 +77,6 @@ Please contact your distribution representative to get information about this is
 
 When _you_ build it and put on PPA.
 
-##How do i donate money?
+##How can I support the project?
 
 Information is [here](http://deadbeef.sourceforge.net/support.html)
