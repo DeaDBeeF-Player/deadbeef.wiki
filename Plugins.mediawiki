@@ -24,8 +24,6 @@ NOTE: deadbeef player developers don't have anything to do with these plugins.
 
 [https://github.com/Serranya/deadbeef-mpris2-plugin deadbeef-mpris2] new MPRIS plugin by Peter Lamby
 
-[http://code.google.com/p/deadbeef-pause-on-lock/ GNOME Pause On Lock] by Ruslan Khusnullin
-
 [http://github.com/barthez/deadbeef-gnome-mmkeys/ GNOME Multimedia Keys support] by Ruslan Khusnullin and Bartłomiej Bułat
 
 [http://github.com/scorpp/db-vk vkontakte.ru plugin] by scorpp
