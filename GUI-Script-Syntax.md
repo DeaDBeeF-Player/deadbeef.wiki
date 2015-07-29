@@ -10,11 +10,11 @@ At the time of writing, the scripted UI works in GTK, Cocoa/OSX, and Android ver
 
 There are 2 main use cases for it:
 
-## Defining the plugin settings UI dialogs.
+### Defining the plugin settings UI dialogs.
 
 This is done by assigning a string constant to the ```configdialog``` field of the DB_plugin_t structure. The dialog can be presented in various ways, and let the user to change the values of the text fields, sliders, etc. Then the result will be applied to the specified config variables.
 
-## Running custom dialogs, usually via menus
+### Running custom dialogs, usually via menus
 
 This is done by calling the run_dialog function of the current GUI plugin.
 
