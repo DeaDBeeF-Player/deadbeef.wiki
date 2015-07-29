@@ -34,7 +34,9 @@ Each script defines 1 dialog. The dialog consists of items. Items are separated 
 
 Strings can be quoted, if they contain spaces.
 
-General syntax of an item: ```property LABEL TYPE[ADDITIONAL_PARAMETERS] KEY DEFAULT_VALUE [ADDITIONAL ARGUMENTS];```
+General syntax of an item:
+
+```property LABEL TYPE[ADDITIONAL_PARAMETERS] KEY DEFAULT_VALUE [ADDITIONAL ARGUMENTS];```
 
 Example:
 
