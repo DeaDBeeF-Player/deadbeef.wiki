@@ -2,7 +2,7 @@
 
 This page is a manual and a scripting reference for the GUI definition language used in many deadbeef plugins to define their settings GUI.
 
-A good way to lean more, and see real-world usage, is to look in the source code for examples of how to do different things.
+A good way to learn more, and see real-world usage, is to look in the source code for examples of how to do different things.
 
 The most important feature of the scripted UI is that the same plugin will work on all supported platforms, and even in 3rd party GUI plugins if they implement the scripting.
 
