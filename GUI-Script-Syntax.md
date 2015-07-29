@@ -8,11 +8,15 @@ The most important feature of the scripted UI is that the same plugin will work 
 
 At the time of writing, the scripted UI works in GTK, Cocoa/OSX, and Android versions.
 
-There are 2 main use cases for it:
+There are 3 main use cases for it:
 
 ### Defining the plugin settings UI dialogs.
 
 This is done by assigning a string constant to the ```configdialog``` field of the DB_plugin_t structure. The dialog can be presented in various ways, and let the user to change the values of the text fields, sliders, etc. Then the result will be applied to the specified config variables.
+
+### DSP plugin instance configuration
+
+Done the same way as for plugin settings, but slightly differently. Each value is get/set using the plugin's instance API, by index, instead of writing to config file.
 
 ### Running custom dialogs, usually via menus
 
@@ -53,3 +57,11 @@ Their values will be written to the configuration file under "myplugin.checkbox"
 * spinbtn[min,max,step] -- same as hscale
 * vscale[min,max,step] -- same as hscale, but vertical (e.g. used in the EQ). This requires vertical layout support, which is not always available.
 * select[count] -- a drop down list, with "count" items; the items go after the default value; the resulting value/default is an index  ```property "ReplayGain mode" select[3] replaygain_mode 0 Disable Track Album;```
+
+## Some real-life examples in deadbeef sources
+
+[GTK UI configuration](https://github.com/Alexey-Yakovenko/deadbeef/blob/master/plugins/gtkui/gtkui.c#L1597) -- The most common use case, for the plugin configuration dialog
+
+[mono2stereo DSP configuration](https://github.com/Alexey-Yakovenko/deadbeef/blob/master/plugins/mono2stereo/mono2stereo.c#L134) -- DSP plugin case
+
+[drive selection in CDDA](https://github.com/Alexey-Yakovenko/deadbeef/blob/master/plugins/cdda/cdda.c#L808) -- Custom dialog case
