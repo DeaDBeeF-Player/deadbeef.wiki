@@ -55,3 +55,5 @@ NOTE: deadbeef player developers don't have anything to do with these plugins.
 [http://github.com/kravich/ddb_customizabletb Customizable toolbar] by Evgeny Kravchenko
 
 [http://github.com/Soukyuu/ddb_misc_replaygain_scan Replaygain scanner] by Ivan Pilipenko
+
+[http://github.com/saivert/ddb_misc_headerbar_GTK3 GTK3 headerbar plugin] by Nicolai Syvertsen
