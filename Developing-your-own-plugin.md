@@ -45,7 +45,7 @@ The file /usr/include/deadbeef/deadbeef.h should've been installed with the play
 
 In the beginning of the file, there is description on how to write your plugin entry point function.
 
-This entry point normally should only do one thing: return a pointer to plugin declaration structure. See source code of other plugins to see how it works. It is very simple concept.
+This entry point normally should only do one thing: return a pointer to plugin declaration structure. See source code of other plugins to see how it works. It is a very simple concept.
 
 ## Plugins initialization order
 
