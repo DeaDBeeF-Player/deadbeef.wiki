@@ -37,7 +37,7 @@ This type of plugins is almost like the Misc plugins, with few important differe
 
 ## Where to start
 
-Normally, you need to #include <deadbeef/deadbeef.h>, and build your plugin as a shared library, like this:
+Normally, you need to #include \<deadbeef/deadbeef.h\>, and build your plugin as a shared library, like this:
 
    gcc -std=c99 -shared -O2 -o myplugin.so myplugin.c
 
