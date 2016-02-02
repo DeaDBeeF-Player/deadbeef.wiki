@@ -59,3 +59,9 @@ NOTE: deadbeef player developers don't have anything to do with these plugins.
 [http://github.com/saivert/ddb_misc_headerbar_GTK3 GTK3 headerbar plugin] by Nicolai Syvertsen
 
 [https://github.com/cboxdoerfer/ddb_vu_meter VU Meter] by Christian Boxdörfer
+
+[https://github.com/cboxdoerfer/ddb_quick_search Quick Search] by Christian Boxdörfer
+
+[https://github.com/cboxdoerfer/ddb_playback_status Playback Status] by Christian Boxdörfer
+
+[https://github.com/cboxdoerfer/ddb_playback_order Playback Order] by Christian Boxdörfer
