@@ -8,10 +8,6 @@ NOTE: deadbeef player developers don't have anything to do with these plugins.
 
 [https://github.com/Alexey-Yakovenko/stereo-widener Stereo Widener DSP] by Steven McDonald
 
-[http://twilightro.kafuka.org/~blackhole89/dump.php M3U reader] (0.4.4 only) by blackhole89
-
-[http://twilightro.kafuka.org/~blackhole89/dump.php DiskWriter (OggVorbis converter)] (0.4.4 only) by blackhole89
-
 [http://github.com/Themaister/RSound RSound output plugin] by Hans-Kristian Arntzen
 
 [https://github.com/kevinvandervlist/deadbeef-ssp pause/resume on screen lock/unlock] by Kevin van der Vlist
