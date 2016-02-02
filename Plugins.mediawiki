@@ -2,11 +2,11 @@ There are the following known 3rd party plugins.
 
 NOTE: deadbeef player developers don't have anything to do with these plugins.
 
-[http://gitorious.org/deadbeef-sm-plugins/jack JACK Output] by Steven McDonald
+[https://github.com/Alexey-Yakovenko/jack JACK Output] by Steven McDonald
 
-[http://gitorious.org/deadbeef-sm-plugins/bs2b BS2B DSP] by Steven McDonald
+[https://github.com/Alexey-Yakovenko/bs2b BS2B DSP] by Steven McDonald
 
-[http://gitorious.org/deadbeef-sm-plugins/stereo-widener Stereo Widener DSP] by Steven McDonald
+[https://github.com/Alexey-Yakovenko/stereo-widener Stereo Widener DSP] by Steven McDonald
 
 [http://twilightro.kafuka.org/~blackhole89/dump.php M3U reader] (0.4.4 only) by blackhole89
 
