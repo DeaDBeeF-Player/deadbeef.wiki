@@ -62,4 +62,4 @@ NOTE: deadbeef player developers don't have anything to do with these plugins.
 
 [https://github.com/cboxdoerfer/ddb_playback_order Playback Order] by Christian Boxdörfer
 
-[https://github.com/vovochka404/deadbeef-statusnotifier-plugin Status Notifier] by Vladimir Perepechin
+[https://github.com/vovochka404/deadbeef-statusnotifier-plugin Status Notifier / Alternative status icon / Appindicator] by Vladimir Perepechin
