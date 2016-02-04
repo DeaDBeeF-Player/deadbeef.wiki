@@ -1,6 +1,6 @@
 There are the following known 3rd party plugins.
 
-NOTE: deadbeef player developers don't have anything to do with these plugins.
+DISCLAIMER: DeaDBeeF Player developers don't have anything to do with these plugins. Use at your own risk.
 
 [https://github.com/Alexey-Yakovenko/jack JACK Output] by Steven McDonald
 
