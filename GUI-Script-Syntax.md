@@ -66,4 +66,4 @@ Their values will be written to the configuration file under "myplugin.checkbox"
 
 [mono2stereo DSP configuration](https://github.com/Alexey-Yakovenko/deadbeef/blob/master/plugins/mono2stereo/mono2stereo.c#L134) -- DSP plugin case
 
-[drive selection in CDDA](https://github.com/Alexey-Yakovenko/deadbeef/blob/master/plugins/cdda/cdda.c#L808) -- Custom dialog case
+[drive selection in CDDA](https://github.com/Alexey-Yakovenko/deadbeef/blob/master/plugins/cdda/cdda.c#L790) -- Custom procedural dialog
