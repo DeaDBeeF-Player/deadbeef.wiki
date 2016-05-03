@@ -4,4 +4,4 @@ A subset of [FB2K title formatting](http://wiki.hydrogenaud.io/index.php?title=F
 
 Don't expect everything to work yet.
 
-It's planned for release 0.7, but can be seen in master branch builds.
+This stuff works in deadbeef 0.7.0 and newer.
