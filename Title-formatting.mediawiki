@@ -1,3 +1,11 @@
+==NOTICE==
+
+This title formatting syntax is deprecated starting with DeaDBeeF 0.7.0.
+
+Please see [Title Formatting 2.0 Page](https://github.com/Alexey-Yakovenko/deadbeef/wiki/Title-formatting-2.0) for the new syntax.
+
+However, this title formatting is still present in the code, for backwards compatibility, and at the time of writing was still used by ShellExec plugin.
+
 ==Intro==
 
 Title formatting works by replacing special known characters with some text.
@@ -34,9 +42,9 @@ in 0.4.4 empty title metadata would be automatically replaced with filename, whi
 * %F full pathname/uri
 * %d directory without path (e.g. /home/user/file.mp3 -> user)
 * %D directory name with full path (e.g. /home/user/file.mp3 -> /home/user)
-* %X total number of selected tracks in current context (e.g. in current playlist) - upcoming in 0.5.2
-* %L total playback length of selected tracks - upcoming in 0.5.2
-* %Z channel configuration (mono/stereo/..) - upcoming in 0.5.2
+* %X total number of selected tracks in current context (e.g. in current playlist)
+* %L total playback length of selected tracks
+* %Z channel configuration (mono/stereo/..)
 
 ===global===
 
