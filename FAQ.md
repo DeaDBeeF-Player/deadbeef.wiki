@@ -10,6 +10,12 @@ Don't submit PO files directly to me.
 
 In the past, LXDE project was doing translation, but not anymore. Please use our own Transifex.
 
+##Last.fm scrobbling suddenly stopped working. My username and password are correct.
+
+Make sure your computer clock is set to correct time.
+
+If this doesn't help, please check the [Last.fm scrobbler server status page](http://status.last.fm/)
+
 ##Deadbeef crashes or freezes. I want to report a bug. How do I do that?
 
 You need to make GDB backtrace.
@@ -18,12 +24,9 @@ You need to make GDB backtrace.
 
 ##Deadbeef takes too much CPU% when playing mp3/ogg/flac
 
-* \<=0.4.4: Try to reduce SRC quality in preferences window (SINC_FASTEST should fit most users)
-* \<=0.4.4: Try to check "Use software ALSA resampling" box (This might reduce audio quality but improve performance. Depends on how ALSA is configured)
-* 0.5.0: switch off Resampler DSP plugin, if you are using it, or reconfigure it to use less CPU-intensive algorithm
+* Try switching off the Resampler DSP plugin, if you are using it, or reconfigure it to use less CPU-intensive algorithm. Make sure to enable ALSA resampling, in ALSA plugin settings.
 * If you are using PulseAudio, try to switch to ALSA output
-* Switch dmix to use 44100 Hz samplerate if your soundcard supports that. Read ALSA manual for the info on how to do that.
-* if you are using version \<=0.4.4 - try updating to 0.5
+* Switch dmix to use 44100 Hz samplerate if your soundcard supports it. Read ALSA manual for the info on how to do that.
 
 ##Deadbeef takes too much CPU% when playing APE files
 
