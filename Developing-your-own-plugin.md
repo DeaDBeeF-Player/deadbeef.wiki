@@ -97,7 +97,7 @@ This will tell deadbeef, that the plugin is compatible with deadbeef 0.5 and up,
 
 ### Setting the API level
 
-The API level is the number corresponding to API minor version, which say's "my plugin requires at least the version x to build".
+The API level is the number corresponding to API minor version, which says "my plugin requires at least version X to build".
 
 By default, it's set to the maximum API version of your deadbeef.h.
 
