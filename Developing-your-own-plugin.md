@@ -16,7 +16,7 @@ DSP plugins accept PCM, and do some processing on it. Good example is EQ. I'm su
 
 ### Misc
 
-Miscellaneous plugins can do anything not directly related to audio and I/O. For example, last.fm scrobbler, converter, GUI extensions, visualizations, etc. Sometimes, they are running in their own thread, sending and receiving signals to and from Deadbeef core, sometimes they are purely event driven. Usually, any plugin which doesn't feet in another category, should be a Misc plugin.
+Miscellaneous plugins can do anything not directly related to audio and I/O. For example, last.fm scrobbler, converter, GUI extensions, visualizations, etc. Sometimes, they are running in their own thread, sending and receiving signals to and from Deadbeef core, sometimes they are purely event driven. Usually, any plugin which doesn't fit in another category, should be a Misc plugin.
 
 ### VFS
 
