@@ -65,3 +65,5 @@ DISCLAIMER: DeaDBeeF Player developers don't have anything to do with these plug
 [https://github.com/vovochka404/deadbeef-statusnotifier-plugin Status Notifier - Alternative status icon / Appindicator / Plasma5 system tray] by Vladimir Perepechin
 
 [https://github.com/splushii/deadbeef-rating Song Rating plugin] by Christian Hernvall
+
+[https://github.com/cspiegel/deadbeef-optimfrog] OptimFROG plugin by Chris Spiegel
