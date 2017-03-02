@@ -66,4 +66,4 @@ DISCLAIMER: DeaDBeeF Player developers don't have anything to do with these plug
 
 [https://github.com/splushii/deadbeef-rating Song Rating plugin] by Christian Hernvall
 
-[https://github.com/cspiegel/deadbeef-optimfrog OptimFROG] OptimFROG plugin by Chris Spiegel
+[https://github.com/cspiegel/deadbeef-optimfrog OptimFROG] by Chris Spiegel
