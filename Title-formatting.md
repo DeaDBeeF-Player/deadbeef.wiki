@@ -1,4 +1,4 @@
-##NOTICE
+## NOTICE
 
 This title formatting syntax is deprecated starting with DeaDBeeF 0.7.0.
 
@@ -6,7 +6,7 @@ Please see [Title Formatting 2.0 Page](https://github.com/Alexey-Yakovenko/deadb
 
 However, this title formatting is still present in the code, for backwards compatibility, and at the time of writing was still used by ShellExec plugin.
 
-##Intro
+## Intro
 
 Title formatting works by replacing special known characters with some text.
 
@@ -14,9 +14,9 @@ Right now, every conversion starts with `%` symbol.
 
 For example: `%a - %t [%l]` will produce something like `Artist - Title [1:23]`
 
-##Predefined conversions
+## Predefined conversions
 
-###Context-specific
+### Context-specific
 
 * `%a` artist
 * `%t` title
@@ -24,11 +24,13 @@ For example: `%a - %t [%l]` will produce something like `Artist - Title [1:23]`
 0.5: gives either "title" metadata if set, or builds from filename<br/>
 that means 0.4.4 and 0.5 should display the same results for `%t`, but they work differently<br/>
 in 0.4.4 empty title metadata would be automatically replaced with filename, which would conflict with what is actually in the file</blockquote>
+
 * `%b` album
 * `%B` band / album artist
 <blockquote>0.4.4: gives whatever was set as "band" metadata at load time<br/>
 0.5: gives "band", or "album artist" or "albumartist" or "artist", whichever exists, in this order</blockquote>
-* `%n1 track nr
+
+* `%n` track nr
 * `%N` numtracks (in album)
 * `%l` length (duration)
 * `%e` playback position
@@ -46,11 +48,11 @@ in 0.4.4 empty title metadata would be automatically replaced with filename, whi
 * `%L` total playback length of selected tracks
 * `%Z` channel configuration (mono/stereo/..)
 
-###Global
+### Global
 
 * `%V` deadbeef version number
 
-##Direct field access
+## Direct field access
 
 This is a new feature in v0.5
 
