@@ -111,4 +111,4 @@ The warnings will tell you which functions are considered deprecated on the sele
 
 ## What's next?
 
-Read other plugin's source code, come chat with devs on IRC, don't be afraid to ask. We are trying to be as friendly to newcomers as possible, and we are willing to help.
+Read other plugin's source code, come chat with devs on Slack, don't be afraid to ask. We are trying to be as friendly to newcomers as possible, and we are willing to help.
