@@ -1,6 +1,6 @@
 #How do i contribute?
 
-see CONTRIBUTING.md file
+Please see the CONTRIBUTING.md file.
 
 ##I want to help with translation. How do I do that?
 
