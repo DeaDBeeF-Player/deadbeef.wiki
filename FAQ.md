@@ -1,6 +1,6 @@
 #How do i contribute?
 
-see http://contributing.appspot.com/deadbeef
+see CONTRIBUTING.md file
 
 ##I want to help with translation. How do I do that?
 
