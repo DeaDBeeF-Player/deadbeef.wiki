@@ -1,5 +1,5 @@
-[[Home]]
-___
+## [[Home]]
+
 ### User docs
 [[Compile]]
 
