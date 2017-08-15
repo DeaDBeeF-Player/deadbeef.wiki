@@ -23,5 +23,3 @@
 [[Encoder Command Line]]
 
 [[GUI Script Syntax]]
-
-[[Porting GUI plugins to deadbeef from 0.5.x to 0.6.0]]
