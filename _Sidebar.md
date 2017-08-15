@@ -1,4 +1,4 @@
-## [[Home]]
+## [[DeadBeef Wiki|Home]]
 
 ### User docs
 [[Compile]]
