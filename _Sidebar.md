@@ -16,7 +16,7 @@
 ### Developer docs
 [[Code guidelines]]
 
-[[Organizing your changes for pull requests]]
+[[Pull requests|Organizing your changes for pull requests]]
 
 [[Developing your own plugin]]
 
