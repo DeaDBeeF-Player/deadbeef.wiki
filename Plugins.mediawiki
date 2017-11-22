@@ -69,3 +69,7 @@ DISCLAIMER: DeaDBeeF Player developers don't have anything to do with these plug
 [https://github.com/cspiegel/deadbeef-optimfrog OptimFROG] by Chris Spiegel
 
 [https://github.com/hyperblast/beefweb BeefWeb - Web UI and HTTP API plugin for DeaDBeeF] by hyperblast
+
+[http://subversion.assembla.com/svn/deadbeef_vfs_archive_reader Multi-format archive reader] by Carlos Nunes
+
+[https://bitbucket.org/Lithopsian/deadbeef-opus/overview Opus input plugin] by Lithopsian
