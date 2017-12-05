@@ -1,8 +1,6 @@
 ## [[DeadBeef Wiki|Home]]
 
 ### User docs
-[[Compile]]
-
 [[Frequently Asked Questions|FAQ]]
 
 [[3rd party plugins|Plugins]]
