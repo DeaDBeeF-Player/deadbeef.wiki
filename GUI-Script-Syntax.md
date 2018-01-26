@@ -62,8 +62,8 @@ Their values will be written to the configuration file under "myplugin.checkbox"
 
 ## Some real-life examples in deadbeef sources
 
-[GTK UI configuration](https://github.com/Alexey-Yakovenko/deadbeef/blob/master/plugins/gtkui/gtkui.c#L1678) -- The most common use case, for the plugin configuration dialog
+[GTK UI configuration](https://github.com/DeaDBeeF-Player/deadbeef/blob/master/plugins/gtkui/gtkui.c#L1950) -- The most common use case, for the plugin configuration dialog
 
-[mono2stereo DSP configuration](https://github.com/Alexey-Yakovenko/deadbeef/blob/master/plugins/mono2stereo/mono2stereo.c#L134) -- DSP plugin case
+[mono2stereo DSP configuration](https://github.com/DeaDBeeF-Player/deadbeef/blob/master/plugins/mono2stereo/mono2stereo.c#L134) -- DSP plugin case
 
-[drive selection in CDDA](https://github.com/Alexey-Yakovenko/deadbeef/blob/master/plugins/cdda/cdda.c#L790) -- Custom procedural dialog
+[drive selection in CDDA](https://github.com/DeaDBeeF-Player/deadbeef/blob/master/plugins/cdda/cdda.c#L1081) -- Custom procedural dialog
