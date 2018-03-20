@@ -73,3 +73,5 @@ DISCLAIMER: DeaDBeeF Player developers don't have anything to do with these plug
 [http://subversion.assembla.com/svn/deadbeef_vfs_archive_reader Multi-format archive reader] by Carlos Nunes
 
 [https://bitbucket.org/Lithopsian/deadbeef-opus/overview Opus input plugin] by Ian Nartowicz
+
+[https://github.com/kuba160/ddb_discord_presence Discord presence] by Jakub Wasylków
