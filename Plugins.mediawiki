@@ -52,7 +52,9 @@ DISCLAIMER: DeaDBeeF Player developers don't have anything to do with these plug
 
 [http://github.com/Soukyuu/ddb_misc_replaygain_scan Replaygain scanner] by Ivan Pilipenko
 
-[http://github.com/saivert/ddb_misc_headerbar_GTK3 GTK3 headerbar plugin] by Nicolai Syvertsen
+[https://github.com/saivert/ddb_misc_headerbar_GTK3 GTK3 headerbar plugin] by Nicolai Syvertsen
+
+[https://github.com/saivert/ddb_output_pulse2 Improved pulseaudio plugin] by Nicolai Syvertsen
 
 [https://github.com/cboxdoerfer/ddb_vu_meter VU Meter] by Christian Boxdörfer
 
