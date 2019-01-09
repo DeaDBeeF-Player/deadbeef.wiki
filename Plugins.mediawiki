@@ -18,7 +18,7 @@ DISCLAIMER: DeaDBeeF Player developers don't have anything to do with these plug
 
 [http://github.com/shaohao/vfs_rar vfs_rar] rar vfs plugin by 少昊
 
-[https://github.com/Serranya/deadbeef-mpris2-plugin deadbeef-mpris2] new MPRIS plugin by Peter Lamby
+[https://github.com/Serranya/deadbeef-mpris2-plugin deadbeef-mpris2] MPRIS plugin by Peter Lamby, provides notification area with media controls and media keys for GNOME and derivatives
 
 [http://github.com/barthez/deadbeef-gnome-mmkeys/ GNOME Multimedia Keys support] by Ruslan Khusnullin and Bartłomiej Bułat
 
