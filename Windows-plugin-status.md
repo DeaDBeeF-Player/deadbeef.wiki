@@ -44,7 +44,7 @@ Not all plugins have been ported to Windows meaning some may not work or some ma
 | sid | No | |
 | psf | Compiles | `mingw-w64-x86_64-zlib` |
 | wildmidi | Compiles | |
-| musepack | Compiles | |
+| musepack | Yes | |
 
 
 
