@@ -11,6 +11,9 @@
 
 [[Title formatting 2.0]]
 
+[[Windows Plugin Status]]
+
+
 ### Developer docs
 [[Code guidelines]]
 
