@@ -24,7 +24,7 @@ Not all plugins have been ported to Windows meaning some may not work or some ma
 | Plugin       | Working | Packages needed |
 | ------------- | ------------- |-----------|
 | portaudio  | Yes   | `mingw-w64-x86_64-portaudio` |  
-| waveout    | Yes (need testing + premake5 script)   | `mingw-w64-x86_64-gtk3  mingw-w64-x86_64-jansson` |
+| waveout    | Yes (need testing + premake5 script)   | |
 | nullout    | Yes   | |
 
 
