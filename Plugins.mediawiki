@@ -79,3 +79,5 @@ DISCLAIMER: DeaDBeeF Player developers don't have anything to do with these plug
 [https://github.com/kuba160/ddb_discord_presence Discord presence] by Jakub Wasylków
 
 [https://github.com/kuba160/ddb_cust_seek Customizable seek hotkey actions] by Jakub Wasylków
+
+[https://github.com/adwylie/deadbeef-playcount Play count tracking] by adwylie
