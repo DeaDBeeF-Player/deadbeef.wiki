@@ -1,10 +1,11 @@
 ## TL;DR
 
-1. Run deadbeef in GDB: `gdb deadbeef`
-2. In GDB command prompt, type `r` and press `Return`.
-3. Make deadbeef crash, and go back to GDB command prompt
-4. Type `thread apply all backtrace` and press `Return`.
-5. Copy and paste the complete output into your bug report (it may be multiple pages).
+1. Make a debug build of deadbeef.
+1. Run deadbeef in GDB: `gdb deadbeef`.
+1. In GDB command prompt, type `r` and press `Return`.
+1. Make deadbeef crash, and go back to GDB command prompt
+1. Type `thread apply all backtrace` and press `Return`.
+1. Copy and paste the complete output into your bug report (it may be multiple pages).
 
 ## Introduction
 
