@@ -101,11 +101,11 @@ The API level is the number corresponding to API minor version, which says "my p
 
 By default, it's set to the maximum API version of your deadbeef.h.
 
-You can change it using the DDB_API_LEVEL preprocessor definition, e.g. by adding -DDDB_API_LEVEL=4 to the CFLAGS in your Makefile, you tell the SDK, that your plugin requires the functions up to API version 1.4 (deadbeef 0.5.5), but not higher. After you do that, any functions or data structures, that appeared in deadbeef 0.5.6 or later, will not be available to your plugin.
+You can change it using the `DDB_API_LEVEL` preprocessor definition, e.g. by adding `-DDDB_API_LEVEL=4` to the CFLAGS in your Makefile, you tell the SDK, that your plugin requires the functions up to API version 1.4 (deadbeef 0.5.5), but not higher. After you do that, any functions or data structures, that appeared in deadbeef 0.5.6 or later, will not be available to your plugin.
 
 ### Getting warnings about deprecation
 
-The deprecation warnings are disabled by default. They can be enabled by setting DDB_WARN_DEPRECATED to 1, e.g. by adding -DDDB_WARN_DEPRECATED=1 to your CFLAGS.
+The deprecation warnings are disabled by default. They can be enabled by setting `DDB_WARN_DEPRECATED` to 1, e.g. by adding `-DDDB_WARN_DEPRECATED=1` to your CFLAGS.
 
 The warnings will tell you which functions are considered deprecated on the selected API level, because better alternatives have been implemented.
 
