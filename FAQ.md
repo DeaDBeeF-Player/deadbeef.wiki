@@ -44,11 +44,13 @@ You might get some overview by checking out the current github project, it shoul
 
 You need to find another player. In Deadbeef, media library might be implemented in the future, but currently we have more important stuff to do.
 
-### Is it planned to make Windows/WM/WCE/iOS ports?
+### Windows port?
 
 Support for Windows 7 and higher has been recently merged. Check [project repo](https://github.com/DeaDBeeF-for-Windows/deadbeef) and [project page](https://deadbeef-for-windows.github.io/).
 
-There are currently no plans to port DeaDBeeF to other platforms.
+### iOS port?
+
+No specific plans.
 
 ### Android port?
 
