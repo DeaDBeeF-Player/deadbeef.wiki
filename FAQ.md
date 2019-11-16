@@ -10,8 +10,6 @@ Please use Transifex [here](https://www.transifex.com/projects/p/deadbeef-player
 
 Don't submit PO files directly to me.
 
-In the past, LXDE project was doing translation, but not anymore. Please use our own Transifex.
-
 ### Deadbeef crashes or freezes. I want to report a bug. How do I do that?
 
 You need to make [[GDB backtrace|GDB HOWTO]].
@@ -28,9 +26,6 @@ You need to make [[GDB backtrace|GDB HOWTO]].
 
 APE files encoded with extreme compression settings may be very CPU intensive to decode. Consider switching to WavPack or FLAC.
 
-### Playlist, settings, etc are not saved if I kill X session, shut down or restart computer, etc
-
-[This bug](https://github.com/Alexey-Yakovenko/deadbeef/issues/1014) is about the issue. Sorry, it's in russian. In general, it doesn't work yet, but I know about the issue, and will fix it when I get to it.
 ### Last.fm scrobbling suddenly stopped working. My username and password are correct.
 
 Make sure your computer clock is set to correct time.
@@ -41,7 +36,9 @@ If this doesn't help, please check the [Last.fm scrobbler server status page](ht
 
 ### Where is the project's roadmap?
 
-In a safe secret place. No, you can't see it.
+It's developed in free time, and doesn't really have a fixed roadmap.
+People are working on whatever is important to them.
+You might get some overview by checking out the current github project, it should list the tasks being worked on for the current release.
 
 ### How do I use collection manager / media library / ... ?
 
@@ -53,21 +50,13 @@ Support for Windows 7 and higher has been recently merged. Check [project repo](
 
 There are currently no plans to port DeaDBeeF to other platforms.
 
-### OS X port?
-
-The Cocoa port is usable, but is highly incomplete, compared to GTKUI, that's why there are no binary releases yet. It can be built in XCode using the supplied project files.
-
-In the past, it was possible to build the GTKUI3 version on OS X using the *nix makefiles, but this is unsupported, and nobody is working on this.
-
 ### Android port?
 
 It is available from Google Play Store. Not as free software though, but most of the source code is available, and plugin API is compatible with desktop version.
 
 For obtaining the most up-to-date sources of GPL and LGPL licensed plugins, please contact me at [this email](mailto:waker@users.sourceforge.net).
 
-### What other portable devices does Deadbeef run on?
-
-People succeeded to build and run it on Pandora and N900.
+The project is mostly dead though, since I don't own any Android devices for a long time.
 
 ### I have a ton of ideas about what features must be added to the player!!!111oneone. Can I become the idea-generator of the project, so that I tell, and developers do what I say?
 
