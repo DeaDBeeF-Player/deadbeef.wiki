@@ -45,6 +45,7 @@ Not all plugins have been ported to Windows meaning some may not work or some ma
 | psf | Compiles | `mingw-w64-x86_64-zlib` |
 | wildmidi | Compiles | |
 | musepack | Yes | |
+| tta | Yes | |
 
 
 
