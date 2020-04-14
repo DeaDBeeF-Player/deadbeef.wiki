@@ -46,7 +46,7 @@ You need to find another player. In Deadbeef, media library might be implemented
 
 ### Windows port?
 
-Support for Windows 7 and higher has been recently merged. Check [project repo](https://github.com/DeaDBeeF-for-Windows/deadbeef) and [project page](https://deadbeef-for-windows.github.io/).
+The windows port is available, and has its own [github repository](https://github.com/DeaDBeeF-for-Windows/deadbeef) and [web page](https://deadbeef-for-windows.github.io/).
 
 ### iOS port?
 
