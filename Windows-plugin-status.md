@@ -69,6 +69,9 @@ Not all plugins have been ported to Windows meaning some may not work or some ma
 | converter_gtk3 | Yes* | `mingw-w64-x86_64-gtk3` |
 | pltbrowser_gtk2 | Yes | `mingw-w64-x86_64-gtk2` |
 | pltbrowser_gtk3 | Yes | `mingw-w64-x86_64-gtk3` |
+| shellexec| Yes| `mingw-w64-x86_64-jansson` |
+| shellexec_gtk2 | Yes| `mingw-w64-x86_64-gtk2 mingw-w64-x86_64-jansson` |
+| shellexec_gtk3 | Yes| `mingw-w64-x86_64-gtk3 mingw-w64-x86_64-jansson` |
 | lastfm | Yes |  `mingw-w64-x86_64-curl` |
 | m3u | Yes | |
 | vfs_curl | Yes | `mingw-w64-x86_64-curl` |
