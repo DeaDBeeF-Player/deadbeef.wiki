@@ -46,6 +46,7 @@ Not all plugins have been ported to Windows meaning some may not work or some ma
 | wildmidi | Compiles | |
 | musepack | Yes | |
 | tta | Yes | |
+| adplug | Yes | |
 
 
 
