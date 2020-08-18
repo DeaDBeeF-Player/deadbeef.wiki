@@ -19,8 +19,9 @@ You need to make [[GDB backtrace|GDB HOWTO]].
 ### Deadbeef takes too much CPU% when playing mp3/ogg/flac
 
 * Try switching off the Resampler DSP plugin, if you are using it, or reconfigure it to use less CPU-intensive algorithm. Make sure to enable ALSA resampling, in ALSA plugin settings.
-* If you are using PulseAudio, try to switch to ALSA output
-* Switch dmix to use 44100 Hz samplerate if your soundcard supports it. Read ALSA manual for the info on how to do that.
+* If you are using PulseAudio, try to switch to ALSA output.
+* If using ALSA, switch dmix to use 44100 Hz samplerate if your soundcard supports it. Read ALSA manual for the info on how to do that.
+* With certain formats (DSF) you need to make sure that Resampler plugin is first in the DSP chain.
 
 ### Deadbeef takes too much CPU% when playing APE files
 
