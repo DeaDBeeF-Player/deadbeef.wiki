@@ -83,3 +83,5 @@ DISCLAIMER: DeaDBeeF Player developers don't have anything to do with these plug
 [https://github.com/adwylie/deadbeef-playcount Play count tracking] by adwylie
 
 [https://github.com/saivert/ddb_output_pw PipeWire output plugin] by Nicolai Syvertsen
+
+[https://notabug.org/positiv_/Automatic-playlist-by-artist-generator Automatic playlist generator by artist name] by positiv_
