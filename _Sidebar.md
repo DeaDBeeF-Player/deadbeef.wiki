@@ -7,8 +7,6 @@
 
 [[GDB HOWTO]]
 
-[[Title formatting]]
-
 [[Title formatting 2.0]]
 
 [[Windows Plugin Status]]
