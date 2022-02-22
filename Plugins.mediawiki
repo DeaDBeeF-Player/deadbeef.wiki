@@ -85,3 +85,5 @@ DISCLAIMER: DeaDBeeF Player developers don't have anything to do with these plug
 [https://github.com/saivert/ddb_output_pw PipeWire output plugin] by Nicolai Syvertsen
 
 [https://notabug.org/positiv_/Automatic-playlist-by-artist-generator Automatic playlist generator by artist name] by positiv_
+
+[https://github.com/tiborhari/ddb_fade DeaDBeeF fade-in/fade-out plugin] by Tibor Hári
