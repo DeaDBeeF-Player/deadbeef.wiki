@@ -5,7 +5,7 @@
 
 [[3rd party plugins|Plugins]]
 
-[[GDB HOWTO]]
+[[Reporting a crash using gdb]]
 
 [[Title formatting 2.0]]
 
