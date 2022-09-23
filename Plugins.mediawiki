@@ -87,3 +87,5 @@ DISCLAIMER: DeaDBeeF Player developers don't have anything to do with these plug
 [https://notabug.org/positiv_/Automatic-playlist-by-artist-generator Automatic playlist generator by artist name] by positiv_
 
 [https://github.com/tiborhari/ddb_fade DeaDBeeF fade-in/fade-out plugin] by Tibor Hári
+
+[https://github.com/joshbarrass/deadbeef_GSFdecoder GSF decoder] by Josh Barrass 
