@@ -11,6 +11,8 @@
 
 [[Windows Plugin Status]]
 
+[[Customizing Media Library Queries]]
+
 
 ### Developer docs
 [[Code guidelines]]
