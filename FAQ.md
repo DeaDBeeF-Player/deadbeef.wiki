@@ -12,7 +12,7 @@ Don't submit PO files directly to me.
 
 ### Deadbeef crashes or freezes. I want to report a bug. How do I do that?
 
-You need to make [[GDB backtrace|GDB HOWTO]].
+You need to make [GDB backtrace](https://github.com/DeaDBeeF-Player/deadbeef/wiki/Reporting-a-crash-using-gdb).
 
 ## Player
 
