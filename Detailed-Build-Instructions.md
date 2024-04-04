@@ -29,6 +29,7 @@ The build scripts will automatically disable plugins, when dependencies could no
 
 ```
 libsamplerate0-dev - for the resampler
+libgtk2.0-dev - for GTK2 interface
 libgtk-3-dev - for GTK3 interface
 libasound2-dev - for ALSA support
 libvorbis-dev - for OGG support
