@@ -1,7 +1,10 @@
 ## [[DeadBeef Wiki|Home]]
 
 ### User docs
+
 [[Frequently Asked Questions|FAQ]]
+
+[[Detailed Build Instructions|Detailed-Build-Instructions]]
 
 [[3rd party plugins|Plugins]]
 
