@@ -2,17 +2,17 @@
 
 ### How do I contribute?
 
-If you want to contribute to a project and make it better, your help is very welcome. Please see the [CONTRIBUTING.md](https://github.com/DeaDBeeF-Player/deadbeef/blob/master/CONTRIBUTING.md) file for more information.
+If you want to contribute to the project and make it better, your help is very welcome. Please see the [CONTRIBUTING.md](https://github.com/DeaDBeeF-Player/deadbeef/blob/master/CONTRIBUTING.md) file for more information.
 
 ### I want to help with translation. How do I do that?
 
 Please use Transifex [here](https://www.transifex.com/projects/p/deadbeef-player/).
-
-Don't submit PO files directly to me.
+Please **don't** submit PO files directly over email or github.
 
 ### Deadbeef crashes or freezes. I want to report a bug. How do I do that?
 
-You need to make [GDB backtrace](https://github.com/DeaDBeeF-Player/deadbeef/wiki/Reporting-a-crash-using-gdb).
+Post a github issue. If it's easily reproducible - no other actions needed.
+If it's not reproducible -- you may need to make a [GDB backtrace](https://github.com/DeaDBeeF-Player/deadbeef/wiki/Reporting-a-crash-using-gdb).
 
 ## Player
 
@@ -30,7 +30,6 @@ APE files encoded with extreme compression settings may be very CPU intensive to
 ### Last.fm scrobbling suddenly stopped working. My username and password are correct.
 
 Make sure your computer clock is set to correct time.
-
 If this doesn't help, please check the [Last.fm scrobbler server status page](http://status.last.fm/)
 
 ## Project
@@ -39,11 +38,10 @@ If this doesn't help, please check the [Last.fm scrobbler server status page](ht
 
 It's developed in free time, and doesn't really have a fixed roadmap.
 People are working on whatever is important to them.
-You might get some overview by checking out the current github project, it should list the tasks being worked on for the current release.
 
 ### How do I use collection manager / media library / ... ?
 
-You need to find another player. In Deadbeef, media library might be implemented in the future, but currently we have more important stuff to do.
+It's available starting with version 1.10, you will need to customize UI a bit to add media library component - use Design Mode.
 
 ### Windows port?
 
@@ -55,28 +53,18 @@ No specific plans.
 
 ### Android port?
 
-It is available from Google Play Store. Not as free software though, but most of the source code is available, and plugin API is compatible with desktop version.
+There used to be 2 releases of Deadbeef for android -- one was simply called "Deadbeef", and the other newer one "DDB2".
+Developer has lost interest in android platform, and abandoned these projects around 2017 or so.
+Releases are no longer available in Google Play Store, and there's no 
 
-For obtaining the most up-to-date sources of GPL and LGPL licensed plugins, please contact me at [this email](mailto:waker@users.sourceforge.net).
+### I have many ideas about what Deadbeef developers should be working on
 
-The project is mostly dead though, since I don't own any Android devices for a long time.
+Post feature requests as github issues. If your ideas are interesting to developers - they may get added eventually.
 
-### I have a ton of ideas about what features must be added to the player!!!111oneone. Can I become the idea-generator of the project, so that I tell, and developers do what I say?
+### Why Deadbeef is not available from \<my favorite distribution\>'s official package repository? or PPA?
 
-No.
+Too much effort needed. Have no time available for that.
 
-### Can you implement \<my favorite feature\>? And when?
+### Can I donate money?
 
-In most cases - yes, I can. Technically. But I don't have time for it, unless it's something simple, and I absolutely love it. In most other cases - patches are welcome.
-
-### Why deadbeef is not available from \<my favorite distribution\>'s official package repository?
-
-Please contact your distribution representative to get information about this issue. In Linux, it's not generally possible for software developers to control whether their software is in the repositories, or not. Please don't contact deadbeef developers with questions about this.
-
-### When will \<the new release\> appear on Ubuntu PPA?
-
-When _you_ build it and put on PPA.
-
-### How can I support the project?
-
-Information is [here](http://deadbeef.sourceforge.net/support.html)
+Check [here](http://deadbeef.sourceforge.net/support.html).
