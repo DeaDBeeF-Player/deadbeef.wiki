@@ -7,7 +7,8 @@ In order to make this process quicker and less painful, it's good to keep multip
 Please don't mix large code reformats with logical changes. Try to keep these in separate commits.
 
 Indentation changes are fine: because git and github can ignore whitespace changes.
-Renaming files should be fine too most of the time
+Renaming files should be fine too most of the time.
+
 But moving large blocks of code is bad. Makes it impossible to see what's really changed.
 
 It's not recommended to squash refactoring commits with code change commits.
