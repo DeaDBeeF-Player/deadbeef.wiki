@@ -57,7 +57,7 @@ Their values will be written to the configuration file under "myplugin.checkbox"
 * checkbox -- a checkbox with 2 states (on/off) ```property "Mono synth" checkbox sid.mono 0;```
 * hscale[min,max,step] -- a horizontal spin button, with min, max values and step size ```property "Left mix:" hscale[0,1,0.001] leftmix 1;```
 * spinbtn[min,max,step] -- same as hscale
-* vscale[min,max,step] -- same as hscale, but vertical (e.g. used in the EQ). You may need to use this in combination with `hbox" item.
+* vscale[min,max,step] -- same as hscale, but vertical (e.g. used in the EQ). You may need to use this in combination with `hbox` item.
 * hbox[count] [hmg] [fill] [expand] [border=X] [spacing=X] [height=X] [noclip] [itemwidth=X] -- horizontal stack with specified number of items. The `count` lines after hbox will be used as cells in the hbox.
 * select[count] -- a drop down list, with "count" items; the items go after the default value; the resulting value/default is an index  ```property "ReplayGain mode" select[3] replaygain_mode 0 Disable Track Album;```
 
