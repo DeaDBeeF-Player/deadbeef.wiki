@@ -1,6 +1,6 @@
 ## TL;DR
 
-1. Make a debug build of deadbeef.
+1. Make or download a debug build of deadbeef.
 1. Run deadbeef in GDB: `gdb deadbeef`.
 1. In GDB command prompt, type `r` and press `Return`.
 1. Make deadbeef crash, and go back to GDB command prompt
@@ -17,11 +17,14 @@ To make a good backtrace, you need a proper build, which contains debug informat
 
 The difference between a "normal" build and a debug build is that the debug build will show the line numbers in every line of the backtrace, while the "normal" build will lack the line numbers, and may also lack all the function and variable names, so the backtrace will only contain memory addresses, which are different for each build, and useless to the developers.
 
-Anyway, even if you're not a programmer - you can make a backtrace, and get the bug fixed. Just follow the instrunctions.
+Anyway, even if you're not a programmer - you can make a backtrace, and get the bug fixed. Just follow the instructions.
 
 You need to know how to run a terminal application, and how to execute a few commands in it. You should also be familiar with compilation basics. The [[Main Page|Home]] in this wiki contains instructions how to compile deadbeef on different operating systems.
 
 ## 1. Making the debug build
+
+NOTE: this is a fairly time consuming process. Often it can be enough to download a regular build and use provided debug symbols.
+If you want to try this route, then skip this section.
 
 At the very least it should be not stripped, which usually means that you need to compile your own build, because most of the pre-built packages are stripped ("strip --strip-unneeded deadbeef" was called by compile script), and the debug information such as line numbers was lost.
 
@@ -31,15 +34,27 @@ Simply doing `./configure && make && sudo make install` is sufficient, but if yo
  `export CFLAGS="-O0 -g"`
 before calling configure. that will allow watching variable values, function arguments, etc. otherwise they will be optimized out, and unavailable.
 
-## 2. Generating the backtrace
+## 2. Downloading a build with debug symbols
 
-* install GDB, e.g. `apt-get install gdb`;
+NOTE: only do this if you're not making your own build from Section 1.
+
+Download the 2 files for the release you need -- the player build, and debug symbols.
+
+![image](https://github.com/user-attachments/assets/fb524ef0-704a-4602-a4ab-ecc284b64fd3 | width=100)
+
+Unpack both files, then move the `deadbeef.debug` file in the same folder as `deadbeef` executable file.
+
+In many cases, this should be a good-enough substitute for proper debug build.
+
+## 3. Generating the backtrace
+
+* install GDB, e.g. `apt install gdb`;
 * run `gdb deadbeef`, and execute `r` command in the GDB shell (the player should start);
 * reproduce a crash, or press CTRL+c in GDB after the hang occurs;
 * in GDB, execute `thread apply all backtrace` command
 * copy the output into email/pastebin/textfile, etc, and send to devs
 
-## 3. After you've got the backtrace
+## 4. After you've got the backtrace
 
 Perhaps you should wait for the developer's response before deleting the build -- maybe he needs additional information that you can acquire from the debug build you have. Having the build would significantly speed up fixing the problem you have.
 
