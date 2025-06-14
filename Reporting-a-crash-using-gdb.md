@@ -40,7 +40,7 @@ NOTE: only do this if you're not making your own build from Section 1.
 
 Download the 2 files for the release you need -- the player build, and debug symbols.
 
-![image](https://github.com/user-attachments/assets/fb524ef0-704a-4602-a4ab-ecc284b64fd3 | width=100)
+![image](https://github.com/user-attachments/assets/fb524ef0-704a-4602-a4ab-ecc284b64fd3)
 
 Unpack both files, then move the `deadbeef.debug` file in the same folder as `deadbeef` executable file.
 
