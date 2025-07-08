@@ -38,13 +38,11 @@ before calling configure. that will allow watching variable values, function arg
 
 NOTE: only do this if you're not making your own build from Section 1.
 
-Download the 2 files for the release you need -- the player build, and debug symbols.
+Download the debug build -- it's compiled with debug symbols, and with optimizations turned off.
 
-![image](https://github.com/user-attachments/assets/fb524ef0-704a-4602-a4ab-ecc284b64fd3)
+<img width="428" alt="image" src="https://github.com/user-attachments/assets/bf76348a-4622-4b69-ba50-916053d9f415" />
 
-Unpack both files, then move the `deadbeef.debug` file in the same folder as `deadbeef` executable file.
-
-In many cases, this should be a good-enough substitute for proper debug build.
+Usually it's best to get the [latest nightly build](https://sourceforge.net/projects/deadbeef/files/travis/linux/master/deadbeef-static-debug_devel-1_x86_64.tar.bz2/download).
 
 ## 3. Generating the backtrace
 
