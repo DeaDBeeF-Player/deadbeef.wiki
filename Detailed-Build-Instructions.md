@@ -51,3 +51,19 @@ libnotify-dev - for notification popups
 libopusfile-dev - for Opus support
 libcdio-dev, libcddb2-dev, libcdio19 - for AudioCD support
 ```
+
+### Installing libdispatch on Ubuntu
+
+Since newer Ubuntu doesn't ship libdispatch, you may need to install it manually.
+For this, you'll need to git clone the code, and build it using cmake and ninja:
+
+```
+sudo apt install cmake ninja-build
+git clone https://github.com/apple/swift-corelibs-libdispatch.git
+cd swift-corelibs-libdispatch
+mkdir build
+cd build
+cmake -G Ninja -DCMAKE_BUILD_TYPE=Release -DCMAKE_INSTALL_PREFIX=/usr/local   ..
+ninja
+sudo ninja install
+```
