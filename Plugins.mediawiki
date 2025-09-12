@@ -89,3 +89,5 @@ DISCLAIMER: DeaDBeeF Player developers don't have anything to do with these plug
 [https://github.com/tiborhari/ddb_fade DeaDBeeF fade-in/fade-out plugin] by Tibor Hári
 
 [https://github.com/joshbarrass/deadbeef_GSFdecoder GSF decoder] by Josh Barrass 
+
+[https://github.com/mschwendt/deadbeef-plugins-fc Future Composer, Hippel TFMX and MCMD playback] by Michael Schwendt
