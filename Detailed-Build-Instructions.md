@@ -59,7 +59,7 @@ For this, you'll need to git clone the code, and build it using cmake and ninja:
 
 ```
 export CC=clang CXX=clang++
-sudo apt install cmake ninja-build
+sudo apt install git cmake ninja-build
 git clone https://github.com/apple/swift-corelibs-libdispatch.git
 cd swift-corelibs-libdispatch
 mkdir build
