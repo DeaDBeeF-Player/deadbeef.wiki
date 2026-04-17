@@ -12,7 +12,7 @@ DISCLAIMER: DeaDBeeF Player developers don't have anything to do with these plug
 
 [https://github.com/kevinvandervlist/deadbeef-ssp pause/resume on screen lock/unlock] by Kevin van der Vlist
 
-[http://bitbucket.org/trollixx/deadbeef-lyrics lyrics sidebar] by Trollix
+[https://github.com/AsVHEn/deadbeef-lyricbar Lyricbar] by Ignat Loskutov and other contributors
 
 [http://bitbucket.org/dsimbiriatin/deadbeef-infobar infobar] lyrics + bio plugin by Not_eXist
 
