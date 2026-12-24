@@ -27,3 +27,5 @@
 [[Encoder Command Line]]
 
 [[GUI Script Syntax]]
+
+[[Localizing your own plugins]]
