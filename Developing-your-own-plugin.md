@@ -103,6 +103,12 @@ By default, it's set to the maximum API version of your deadbeef.h.
 
 You can change it using the `DDB_API_LEVEL` preprocessor definition, e.g. by adding `-DDDB_API_LEVEL=4` to the CFLAGS in your Makefile, you tell the SDK, that your plugin requires the functions up to API version 1.4 (deadbeef 0.5.5), but not higher. After you do that, any functions or data structures, that appeared in deadbeef 0.5.6 or later, will not be available to your plugin.
 
+### Localization
+
+DeaDBeeF can't translate your plugin's texts for you, so your plugin needs to bring its own translations. You can embed them in the plugin with [tinytext](https://github.com/DeaDBeeF-Player/tinytext), the small library DeaDBeeF itself uses, and still ship a single file.
+
+See [Localizing 3rd-party plugins](https://github.com/DeaDBeeF-Player/deadbeef/blob/master/docs/LOCALIZING_3RD_PARTY_PLUGINS.md) for instructions and a sample plugin.
+
 ### Getting warnings about deprecation
 
 The deprecation warnings are disabled by default. They can be enabled by setting `DDB_WARN_DEPRECATED` to 1, e.g. by adding `-DDDB_WARN_DEPRECATED=1` to your CFLAGS.
