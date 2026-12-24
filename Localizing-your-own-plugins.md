@@ -1,1 +1,0 @@
-Please refer to the documentation page [Localising 3rd party plugins](https://github.com/DeaDBeeF-Player/deadbeef/blob/master/docs/LOCALIZING_3RD_PARTY_PLUGINS.md).
