@@ -7,7 +7,7 @@ If you want to contribute to the project and make it better, your help is very w
 ### I want to help with translation. How do I do that?
 
 If you find an issue with translation, please submit a new issue.
-At the time of writing (Dec 2026), translations are being managed by a coding agent, and the process for human contributions has not been established yes.
+At the time of writing (Dec 2026), translations are being managed by a coding agent, and the process for human contributions has not been established yet.
 
 ### Deadbeef crashes or freezes. I want to report a bug. How do I do that?
 
