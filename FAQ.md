@@ -106,4 +106,8 @@ Meanwhile, you can get DeaDBeeF from [the official website](https://deadbeef.sou
 
 ### Can I donate money?
 
-Yes, please see [the support page](https://deadbeef.sourceforge.io/support.html).
+Yes, thank you! DeaDBeeF is free, and it's developed in free time, so every donation is appreciated. You can find the ways to donate on [the support page](https://deadbeef.sourceforge.io/support.html).
+
+Donations are voluntary: they don't unlock any features, and don't buy priority for bug reports or feature requests.
+
+If you'd rather help in another way, you can [report bugs](https://github.com/DeaDBeeF-Player/deadbeef/issues), [contribute code](https://github.com/DeaDBeeF-Player/deadbeef/blob/master/CONTRIBUTING.md), or tell your friends about the player.
