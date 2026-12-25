@@ -58,7 +58,7 @@ No specific plans.
 
 There used to be 2 releases of Deadbeef for android -- one was simply called "Deadbeef", and the other newer one "DDB2".
 Developer has lost interest in android platform, and abandoned these projects around 2017 or so.
-Releases are no longer available in Google Play Store, and there's no 
+Releases are no longer available in Google Play Store, and there's no plans to bring them back.
 
 ### I have many ideas about what Deadbeef developers should be working on
 
