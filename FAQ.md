@@ -6,68 +6,74 @@ If you want to contribute to the project and make it better, your help is very w
 
 ### I want to help with translation. How do I do that?
 
-If you find an issue with translation, please submit a new issue.
+If you find an issue with a translation, please submit a new issue.
 At the time of writing (Dec 2026), translations are being managed by a coding agent, and the process for human contributions has not been established yet.
 
-It is not recommended to submit pull requests, unless you find a mistake in the existing translations, and want to correct.
+It is not recommended to submit pull requests, unless you find a mistake in the existing translations, and want to correct it.
 Your submission will go through a coding agent screening anyway, and it's not guaranteed that the change will land as-is.
 
-### Deadbeef crashes or freezes. I want to report a bug. How do I do that?
+### DeaDBeeF crashes or freezes. I want to report a bug. How do I do that?
 
-Post a github issue. If it's easily reproducible - no other actions needed.
-If it's not reproducible -- you may need to make a [GDB backtrace](https://github.com/DeaDBeeF-Player/deadbeef/wiki/Reporting-a-crash-using-gdb).
+Post a [GitHub issue](https://github.com/DeaDBeeF-Player/deadbeef/issues). If the problem is easy to reproduce, describe the steps -- no other actions are needed.
+If it's not, you may need to make a [[GDB backtrace|Reporting a crash using gdb]].
 
 ## Player
 
-### Deadbeef takes too much CPU% when playing mp3/ogg/flac
+### DeaDBeeF uses too much CPU when playing MP3/Ogg/FLAC
 
-* Try switching off the Resampler DSP plugin, if you are using it, or reconfigure it to use less CPU-intensive algorithm. Make sure to enable ALSA resampling, in ALSA plugin settings.
-* If you are using PulseAudio, try to switch to ALSA output.
-* If using ALSA, switch dmix to use 44100 Hz samplerate if your soundcard supports it. Read ALSA manual for the info on how to do that.
-* With certain formats (DSF) you need to make sure that Resampler plugin is first in the DSP chain.
+* Try switching off the Resampler DSP plugin, if you are using it, or reconfigure it to use a less CPU-intensive algorithm. Make sure to enable ALSA resampling in the ALSA plugin settings.
+* If you are using PulseAudio, try switching to the ALSA output.
+* If you are using ALSA, switch dmix to the 44100 Hz sample rate, if your sound card supports it. Read the ALSA manual to find out how to do that.
+* With certain formats (DSF), you need to make sure that the Resampler plugin is first in the DSP chain.
 
-### Deadbeef takes too much CPU% when playing APE files
+### DeaDBeeF uses too much CPU when playing APE files
 
-APE files encoded with extreme compression settings may be very CPU intensive to decode. Consider switching to WavPack or FLAC.
+APE files encoded with extreme compression settings may be very CPU-intensive to decode. Consider switching to WavPack or FLAC.
 
 ### Last.fm scrobbling suddenly stopped working. My username and password are correct.
 
-Make sure your computer clock is set to correct time.
-If this doesn't help, please check the [Last.fm scrobbler server status page](http://status.last.fm/)
+Make sure your computer clock is set to the correct time.
+If this doesn't help, check whether [Last.fm](https://www.last.fm/) itself is working.
+
+### How do I use the collection manager / media library / ... ?
+
+The media library is available starting with version 1.10. You may need to customize the UI to add the media library widget: turn on Design Mode, and insert it where you like.
+
+See also [[Customizing Media Library Queries]].
 
 ## Project
 
 ### Where is the project's roadmap?
 
-It's developed in free time, and doesn't really have a fixed roadmap.
+DeaDBeeF is developed in free time, and doesn't really have a fixed roadmap.
 People are working on whatever is important to them.
 
-### How do I use collection manager / media library / ... ?
+### Is there a Windows version?
 
-It's available starting with version 1.10, you will need to customize UI a bit to add media library component - use Design Mode.
+Yes. Builds for Windows (x86_64) are made from the main repository: see the [nightly Windows builds](https://sourceforge.net/projects/deadbeef/files/Builds/master/windows/).
 
-### Windows port?
+There is also the separate DeaDBeeF for Windows project, with its own [GitHub repository](https://github.com/DeaDBeeF-for-Windows/deadbeef) and [web page](https://deadbeef-for-windows.github.io/).
 
-The windows port is available, and has its own [github repository](https://github.com/DeaDBeeF-for-Windows/deadbeef) and [web page](https://deadbeef-for-windows.github.io/).
+The following plugins are not available in the Windows builds, because they depend on features of other systems: ALSA, OSS, PulseAudio and PipeWire outputs, Audio CD, MMS streaming, MPRIS, and desktop notifications.
 
-### iOS port?
+### Is there an iOS version?
 
-No specific plans.
+There are no specific plans.
 
-### Android port?
+### Is there an Android version?
 
-There used to be 2 releases of Deadbeef for android -- one was simply called "Deadbeef", and the other newer one "DDB2".
-Developer has lost interest in android platform, and abandoned these projects around 2017 or so.
-Releases are no longer available in Google Play Store, and there's no plans to bring them back.
+There used to be 2 releases of DeaDBeeF for Android -- one was simply called "DeaDBeeF", and the other, newer one was called "DDB2".
+The developer has lost interest in the Android platform, and abandoned these projects around 2017.
+The releases are no longer available in the Google Play Store, and there are no plans to bring them back.
 
-### I have many ideas about what Deadbeef developers should be working on
+### I have many ideas about what DeaDBeeF developers should be working on
 
-Post feature requests as github issues. If your ideas are interesting to developers - they may get added eventually.
+Post feature requests as [GitHub issues](https://github.com/DeaDBeeF-Player/deadbeef/issues). If your ideas are interesting to the developers, they may get added eventually.
 
-### Why Deadbeef is not available from \<my favorite distribution\>'s official package repository? or PPA?
+### Why is DeaDBeeF not available from \<my favorite distribution\>'s official package repository, or a PPA?
 
-Too much effort needed. Have no time available for that.
+It takes too much effort, and we have no time available for that.
 
 ### Can I donate money?
 
-Check [here](http://deadbeef.sourceforge.net/support.html).
+Yes, please see [the support page](https://deadbeef.sourceforge.io/support.html).

@@ -1,93 +1,63 @@
-There are the following known 3rd party plugins.
+These are the known 3rd party plugins for DeaDBeeF.
 
-DISCLAIMER: DeaDBeeF Player developers don't have anything to do with these plugins. Use at your own risk.
+DISCLAIMER: These plugins are made by their respective authors, and are not supported by the DeaDBeeF developers, even if the repository is hosted under DeaDBeeF-Player. Use at your own risk.
 
-[https://github.com/Alexey-Yakovenko/jack JACK Output] by Steven McDonald
+== Output ==
 
-[https://github.com/Alexey-Yakovenko/bs2b BS2B DSP] by Steven McDonald
+* [https://github.com/DeaDBeeF-Player/jack JACK output] by Steven McDonald
+* [https://github.com/Themaister/RSound RSound output] by Hans-Kristian Arntzen
+* [https://github.com/saivert/ddb_output_pulse2 Improved PulseAudio output] by Nicolai Syvertsen
+* [https://github.com/saivert/ddb_output_pw PipeWire output] by Nicolai Syvertsen (DeaDBeeF also has a built-in PipeWire output)
 
-[https://github.com/Alexey-Yakovenko/stereo-widener Stereo Widener DSP] by Steven McDonald
+== DSP ==
 
-[http://github.com/Themaister/RSound RSound output plugin] by Hans-Kristian Arntzen
+* [https://github.com/DeaDBeeF-Player/bs2b BS2B] by Steven McDonald
+* [https://github.com/DeaDBeeF-Player/stereo-widener Stereo Widener] by Steven McDonald
+* [https://github.com/tiborhari/ddb_fade Fade-in/fade-out] by Tibor Hári
 
-[https://github.com/kevinvandervlist/deadbeef-ssp pause/resume on screen lock/unlock] by Kevin van der Vlist
+== File formats and archives ==
 
-[https://github.com/AsVHEn/deadbeef-lyricbar Lyricbar] by Ignat Loskutov and other contributors
+* [https://github.com/jchv/deadbeef-vgmstream vgmstream] by John Chadwick
+* [https://github.com/cspiegel/deadbeef-optimfrog OptimFROG] by Chris Spiegel
+* [https://github.com/joshbarrass/deadbeef_GSFdecoder GSF decoder] by Josh Barrass
+* [https://github.com/mschwendt/deadbeef-plugins-fc Future Composer, Hippel TFMX and MCMD playback] by Michael Schwendt
+* [https://github.com/DeaDBeeF-Player/vfs_rar RAR archives] by 少昊
 
-[http://bitbucket.org/dsimbiriatin/deadbeef-infobar infobar] lyrics + bio plugin by Not_eXist
+== User interface ==
 
-[http://github.com/shaohao/vfs_rar vfs_rar] rar vfs plugin by 少昊
+* [https://github.com/AsVHEn/deadbeef-lyricbar Lyricbar] by Ignat Loskutov and other contributors
+* [https://github.com/DeaDBeeF-Player/deadbeef-infobar Infobar]: lyrics and artist biography, by Not_eXist
+* [https://github.com/cboxdoerfer/ddb_waveform_seekbar Waveform Seekbar] by Christian Boxdörfer
+* [https://sourceforge.net/projects/deadbeef-wf/ Waveform display similar to SoundCloud] by Zykure
+* [https://github.com/cboxdoerfer/ddb_musical_spectrum Musical Spectrum] by Christian Boxdörfer
+* [https://github.com/cboxdoerfer/ddb_spectrogram Spectrogram] by Christian Boxdörfer
+* [https://github.com/cboxdoerfer/ddb_vu_meter VU Meter] by Christian Boxdörfer
+* [https://github.com/cboxdoerfer/ddb_quick_search Quick Search] by Christian Boxdörfer
+* [https://github.com/cboxdoerfer/ddb_playback_status Playback Status] by Christian Boxdörfer
+* [https://github.com/cboxdoerfer/ddb_playback_order Playback Order] by Christian Boxdörfer
+* [https://github.com/cboxdoerfer/ddb_bookmark_manager Bookmark Manager] by Christian Boxdörfer
+* [https://github.com/cboxdoerfer/ddb_replaygain_control ReplayGain control] by Christian Boxdörfer
+* [https://sourceforge.net/projects/deadbeef-fb/ FileBrowser] by Jan D. Behrens
+* [https://github.com/kravich/ddb_customizabletb Customizable toolbar] by Evgeny Kravchenko
+* [https://github.com/saivert/ddb_misc_headerbar_GTK3 GTK3 headerbar] by Nicolai Syvertsen
+* [https://github.com/vovochka404/deadbeef-statusnotifier-plugin Status Notifier]: alternative status icon / AppIndicator / Plasma 5 system tray, by Vladimir Perepechin
+* [https://github.com/splushii/deadbeef-rating Song Rating] by Christian Hernvall
 
-[https://github.com/Serranya/deadbeef-mpris2-plugin deadbeef-mpris2] MPRIS plugin by Peter Lamby, provides notification area with media controls and media keys for GNOME and derivatives
+== Other ==
 
-[http://github.com/barthez/deadbeef-gnome-mmkeys/ GNOME Multimedia Keys support] by Ruslan Khusnullin and Bartłomiej Bułat
+* [https://github.com/hyperblast/beefweb Beefweb]: web UI and HTTP API, by hyperblast
+* [https://github.com/kuba160/ddb_discord_presence Discord presence] by Jakub Wasylków
+* [https://github.com/kuba160/ddb_cust_seek Customizable seek hotkey actions] by Jakub Wasylków
+* [https://github.com/adwylie/deadbeef-playcount Play count tracking] by adwylie
+* [https://github.com/kevinvandervlist/deadbeef-ssp Pause/resume on screen lock/unlock] by Kevin van der Vlist
+* [https://github.com/skystrife/deadbeef-ipod iPod support] by Chase Geigle
+* [https://github.com/Soukyuu/ddb_misc_replaygain_scan ReplayGain scanner] by Ivan Pilipenko (DeaDBeeF also has a built-in ReplayGain scanner)
 
-[http://github.com/scorpp/db-vk vkontakte.ru plugin] by scorpp
+== Archived ==
 
-[http://github.com/redpunk231/deadbeef-qt qt gui plugin] by Anton Novikov, Semen Minyushov and Karjavin Roman
+The authors have archived these projects, so they don't get updates anymore, and may not work with current DeaDBeeF versions.
 
-[http://github.com/johnwchadwick/deadbeef-vgmstream deadbeef-vgmstream plugin] by John Chadwick
-
-[http://sourceforge.net/projects/deadbeef-fb/ FileBrowser plugin] by Jan D. Behrens
-
-[http://github.com/cboxdoerfer/ddb_waveform_seekbar Waveform Seekbar] by Christian Boxdörfer
-
-[http://github.com/cboxdoerfer/ddb_musical_spectrum Musical Spectrum] by Christian Boxdörfer
-
-[http://github.com/cboxdoerfer/ddb_spectrogram Spectrogram] by Christian Boxdörfer
-
-[http://github.com/cboxdoerfer/ddb_bookmark_manager Bookmark Manager] by Christian Boxdörfer
-
-[http://github.com/skystrife/deadbeef-ipod IPod support] by Chase Geigle
-
-[http://github.com/dzidzitop/gravifon_lastfm_scrobbler_deadbeef_plugins An alternative last.fm scrobbler] by Dźmitry Laŭčuk
-
-[http://github.com/cboxdoerfer/ddb_replaygain_control Replay gain control] by Christian Boxdörfer
-
-[http://sourceforge.net/projects/deadbeef-wf/ Waveform display similar to SoundCloud] by Zykure
-
-[http://github.com/JesseFarebro/deadbeef-librarybrowser Folder-based library browser] by Jesse Farebrother
-
-[http://github.com/kravich/ddb_customizabletb Customizable toolbar] by Evgeny Kravchenko
-
-[http://github.com/Soukyuu/ddb_misc_replaygain_scan Replaygain scanner] by Ivan Pilipenko
-
-[https://github.com/saivert/ddb_misc_headerbar_GTK3 GTK3 headerbar plugin] by Nicolai Syvertsen
-
-[https://github.com/saivert/ddb_output_pulse2 Improved pulseaudio plugin] by Nicolai Syvertsen
-
-[https://github.com/cboxdoerfer/ddb_vu_meter VU Meter] by Christian Boxdörfer
-
-[https://github.com/cboxdoerfer/ddb_quick_search Quick Search] by Christian Boxdörfer
-
-[https://github.com/cboxdoerfer/ddb_playback_status Playback Status] by Christian Boxdörfer
-
-[https://github.com/cboxdoerfer/ddb_playback_order Playback Order] by Christian Boxdörfer
-
-[https://github.com/vovochka404/deadbeef-statusnotifier-plugin Status Notifier - Alternative status icon / Appindicator / Plasma5 system tray] by Vladimir Perepechin
-
-[https://github.com/splushii/deadbeef-rating Song Rating plugin] by Christian Hernvall
-
-[https://github.com/cspiegel/deadbeef-optimfrog OptimFROG] by Chris Spiegel
-
-[https://github.com/hyperblast/beefweb BeefWeb - Web UI and HTTP API plugin for DeaDBeeF] by hyperblast
-
-[http://subversion.assembla.com/svn/deadbeef_vfs_archive_reader Multi-format archive reader] by Carlos Nunes
-
-[https://bitbucket.org/Lithopsian/deadbeef-opus/overview Opus input plugin] by Ian Nartowicz
-
-[https://github.com/kuba160/ddb_discord_presence Discord presence] by Jakub Wasylków
-
-[https://github.com/kuba160/ddb_cust_seek Customizable seek hotkey actions] by Jakub Wasylków
-
-[https://github.com/adwylie/deadbeef-playcount Play count tracking] by adwylie
-
-[https://github.com/saivert/ddb_output_pw PipeWire output plugin] by Nicolai Syvertsen
-
-[https://notabug.org/positiv_/Automatic-playlist-by-artist-generator Automatic playlist generator by artist name] by positiv_
-
-[https://github.com/tiborhari/ddb_fade DeaDBeeF fade-in/fade-out plugin] by Tibor Hári
-
-[https://github.com/joshbarrass/deadbeef_GSFdecoder GSF decoder] by Josh Barrass 
-
-[https://github.com/mschwendt/deadbeef-plugins-fc Future Composer, Hippel TFMX and MCMD playback] by Michael Schwendt
+* [https://github.com/Serranya/deadbeef-mpris2-plugin deadbeef-mpris2]: MPRIS plugin, by Peter Lamby (MPRIS support is now built into DeaDBeeF)
+* [https://github.com/zhanghai/deadbeef-gnome-mmkeys GNOME Multimedia Keys support] by Ruslan Khusnullin and Bartłomiej Bułat
+* [https://github.com/JesseFarebro/deadbeef-librarybrowser Folder-based library browser] by Jesse Farebrother (DeaDBeeF now has a built-in media library)
+* [https://github.com/scorpp/db-vk vkontakte.ru] by scorpp
