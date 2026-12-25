@@ -9,6 +9,9 @@ If you want to contribute to the project and make it better, your help is very w
 If you find an issue with translation, please submit a new issue.
 At the time of writing (Dec 2026), translations are being managed by a coding agent, and the process for human contributions has not been established yet.
 
+It is not recommended to submit pull requests, unless you find a mistake in the existing translations, and want to correct.
+Your submission will go through a coding agent screening anyway, and it's not guaranteed that the change will land as-is.
+
 ### Deadbeef crashes or freezes. I want to report a bug. How do I do that?
 
 Post a github issue. If it's easily reproducible - no other actions needed.
