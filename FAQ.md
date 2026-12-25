@@ -92,7 +92,17 @@ Post feature requests as [GitHub issues](https://github.com/DeaDBeeF-Player/dead
 
 ### Why is DeaDBeeF not available from \<my favorite distribution\>'s official package repository, or a PPA?
 
-It takes too much effort, and we have no time available for that.
+Because of the packaging rules of most Linux distributions. They require programs to use the libraries which the distribution itself provides, and don't accept programs that bring their own.
+
+This can't work for DeaDBeeF. It's a cross-platform player, and it has to work equally well on all systems, so it depends on:
+
+* **Custom libraries**, made or adapted specifically to make DeaDBeeF work on all supported platforms.
+* **Patched libraries.** Some libraries need fixes to work correctly, or to be fast enough. The versions packaged by distributions don't have these fixes, and are often out of date.
+* **Libraries which many distributions don't have at all**, such as libdispatch, which is missing from Debian and recent Ubuntu versions.
+
+Removing all this to satisfy the packaging rules would make the player worse for everyone. Changing the rules is up to the distributions, so if you'd like to see DeaDBeeF in yours, please ask its maintainers.
+
+Meanwhile, you can get DeaDBeeF from [the official website](https://deadbeef.sourceforge.io/download.html). The builds there include everything they need, and there are also packages for Debian/Ubuntu and Arch Linux.
 
 ### Can I donate money?
 
