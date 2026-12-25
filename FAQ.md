@@ -33,13 +33,33 @@ APE files encoded with extreme compression settings may be very CPU-intensive to
 ### Last.fm scrobbling suddenly stopped working. My username and password are correct.
 
 Make sure your computer clock is set to the correct time.
-If this doesn't help, check whether [Last.fm](https://www.last.fm/) itself is working.
+If this doesn't help, check whether Last.fm has an outage: see the official status account on [Mastodon](https://mastodon.world/@lastfmstatus) or [Bluesky](https://bsky.app/profile/lastfmstatus.bsky.social), or the [Last.fm support forums](https://support.last.fm/).
 
 ### How do I use the collection manager / media library / ... ?
 
-The media library is available starting with version 1.10. You may need to customize the UI to add the media library widget: turn on Design Mode, and insert it where you like.
+The media library is available starting with version 1.10. It finds the music in the folders you choose, and displays it as a tree. How to open it depends on the user interface.
 
-See also [[Customizing Media Library Queries]].
+**CocoaUI** (the default on macOS and in the nightly Windows builds)
+
+The media library is in the sidebar of the main window.
+
+1. If you don't see the sidebar, select `View` → `Show Sidebar`.
+2. Click `Configure` at the top of the sidebar. You can also open these settings from the menu: `Media Library Settings…` is in the application menu on macOS, and in the `Edit` menu on other systems.
+3. Make sure that `Enable media library` is checked, and click `+` to add your music folders. Scanning starts right away.
+
+**GTK UI** (the default on Linux)
+
+1. Turn on `View` → `Design Mode`.
+2. Right-click the place where you want the media library, and insert the `Media Library Viewer` widget. Then turn Design Mode off.
+3. Click `Configure` in the widget, and add your music folders.
+
+**Playing music from the media library**
+
+* Double-click a track, or a whole album, artist or folder, to play it. NOTE: this replaces the contents of the playlist named "Default".
+* Middle-click to add it to the end of that playlist instead, without replacing anything.
+* You can also drag items to any playlist.
+* Use the search field above the tree to find something quickly.
+* Use the dropdown above the tree to switch between views, such as "Albums" or "Folders". To create your own, see [[Customizing Media Library Queries]].
 
 ## Project
 
